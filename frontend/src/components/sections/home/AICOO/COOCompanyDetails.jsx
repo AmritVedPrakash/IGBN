@@ -1,4 +1,4 @@
-import {
+﻿import {
   ArrowLeft,
   ArrowRight,
   BriefcaseBusiness,
@@ -86,7 +86,7 @@ export default function COOCompanyDetails({
   return (
     <>
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           className="coo-progress-track"
           role="progressbar"
@@ -120,7 +120,7 @@ export default function COOCompanyDetails({
               <span className="coo-form-section-icon"><Building2 size={20} /></span>
               <div>
                 <h2>1. Basic Company Information</h2>
-                <p>Let’s start with the essential details about your company.</p>
+                <p>Letâ€™s start with the essential details about your company.</p>
               </div>
               <span className="coo-required-note">Required fields <span>*</span></span>
             </div>
@@ -294,7 +294,7 @@ export default function COOCompanyDetails({
           <section className="coo-assistant-card">
             <div className="coo-assistant-message">
               Share your company basics so I can tailor your AI team. No confidential records needed.
-              <span>— AI COO</span>
+              <span>â€” AI COO</span>
             </div>
             <img alt="Your AI COO assistant" className="coo-assistant-image" src={aiAgentImage} />
           </section>
@@ -307,7 +307,7 @@ export default function COOCompanyDetails({
                 <p>Company Profile / Presentation (Optional)</p>
               </div>
             </div>
-            <p>You can upload your company profile, brochure or presentation. I’ll read and extract the relevant information for you.</p>
+            <p>You can upload your company profile, brochure or presentation. Iâ€™ll read and extract the relevant information for you.</p>
             <label className="coo-upload-dropzone" htmlFor="coo-company-profile">
               <CloudUpload size={27} />
               <span>{companyDetails.companyProfile || "Click to upload or drag and drop files"}</span>
@@ -357,4 +357,5 @@ export default function COOCompanyDetails({
     </>
   );
 }
+
 

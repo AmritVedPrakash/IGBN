@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { ArrowLeft, ArrowRight, Building2, Boxes, Brain, BriefcaseBusiness, ChartNoAxesColumnIncreasing, CircleHelp, FileText, Globe2, Headset, LockKeyhole, Network, Settings, ShieldCheck, Sparkles, Target, Users, Workflow } from "lucide-react";
 import { Link } from "react-router-dom";
 import COORegistrationSidebar from "./COORegistrationSidebar";
@@ -10,7 +10,6 @@ import COOBusinessModel from "./COOBusinessModel";
 import COOOperationsSupplyChain from "./COOOperationsSupplyChain";
 import COOPeopleOrganization from "./COOPeopleOrganization";
 import COOCompanyKnowledge from "./COOCompanyKnowledge";
-import COOSystemsWorkspace from "./COOSystemsWorkspace";
 import COOManagementGoals from "./COOManagementGoals";
 import COOAIWorkforce from "./COOAIWorkforce";
 import COOMeetEmployees from "./COOMeetEmployees";
@@ -319,7 +318,7 @@ export default function COORegistration() {
 
       if (
         Object.prototype.hasOwnProperty.call(savedDraft, "currentStep") &&
-        (!Number.isInteger(savedDraft.currentStep) || savedDraft.currentStep < 1 || savedDraft.currentStep > 20)
+        (!Number.isInteger(savedDraft.currentStep) || savedDraft.currentStep < 1 || savedDraft.currentStep > 19)
       ) {
         throw new Error("Saved registration progress has an unexpected value.");
       }
@@ -716,12 +715,12 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOSystemsWorkspace
+          <COOManagementGoals
             currentStep={currentStep - 1}
-            systemsData={systemsData}
+            managementData={managementData}
             draftMessage={draftMessage}
             onBack={() => setCurrentStep(9)}
-            onChange={updateSystemsData}
+            onChange={updateManagementData}
             onSaveProgress={() => saveDraft(10)}
             onNext={() => {
               saveDraft(11);
@@ -738,17 +737,15 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOManagementGoals
+          <COOAIWorkforce
             currentStep={currentStep - 1}
-            managementData={managementData}
+            totalSteps={18}
+            workforceData={workforceData}
             draftMessage={draftMessage}
-            onBack={() => setCurrentStep(10)}
-            onChange={updateManagementData}
+            onBack={() => navigateToStep(10)}
+            onChange={updateWorkforceData}
             onSaveProgress={() => saveDraft(11)}
-            onNext={() => {
-              saveDraft(12);
-              setCurrentStep(12);
-            }}
+            onNext={() => navigateToStep(12)}
           />
         </div>
       </main>
@@ -760,13 +757,11 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOAIWorkforce
-            currentStep={currentStep - 1}
-            totalSteps={19}
-            workforceData={workforceData}
+          <COOMeetEmployees
+            currentStep={11}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(11)}
-            onChange={updateWorkforceData}
             onSaveProgress={() => saveDraft(12)}
             onNext={() => navigateToStep(13)}
           />
@@ -780,9 +775,9 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOMeetEmployees
+          <COOConnectAITeam
             currentStep={12}
-            totalSteps={19}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(12)}
             onSaveProgress={() => saveDraft(13)}
@@ -798,9 +793,9 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOConnectAITeam
+          <COOConnectBusinessTools
             currentStep={13}
-            totalSteps={19}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(13)}
             onSaveProgress={() => saveDraft(14)}
@@ -816,9 +811,9 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOConnectBusinessTools
+          <COOSetPermissionsApprovals
             currentStep={14}
-            totalSteps={19}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(14)}
             onSaveProgress={() => saveDraft(15)}
@@ -834,9 +829,9 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOSetPermissionsApprovals
+          <COODefineAITeamWorks
             currentStep={15}
-            totalSteps={19}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(15)}
             onSaveProgress={() => saveDraft(16)}
@@ -852,9 +847,9 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COODefineAITeamWorks
+          <COOTestAIWorkforce
             currentStep={16}
-            totalSteps={19}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(16)}
             onSaveProgress={() => saveDraft(17)}
@@ -870,9 +865,9 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOTestAIWorkforce
+          <COOActivateAIWorkforce
             currentStep={17}
-            totalSteps={19}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(17)}
             onSaveProgress={() => saveDraft(18)}
@@ -888,31 +883,13 @@ export default function COORegistration() {
       <main className="coo-registration">
         <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
         <div className="coo-registration-workspace">
-          <COOActivateAIWorkforce
+          <COOAIWorkforceControlCenter
             currentStep={18}
-            totalSteps={19}
+            totalSteps={18}
             draftMessage={draftMessage}
             onBack={() => navigateToStep(18)}
             onSaveProgress={() => saveDraft(19)}
             onNext={() => navigateToStep(20)}
-          />
-        </div>
-      </main>
-    );
-  }
-
-  if (currentStep === 20) {
-    return (
-      <main className="coo-registration">
-        <COORegistrationSidebar currentStep={currentStep} onStepClick={navigateToStep} />
-        <div className="coo-registration-workspace">
-          <COOAIWorkforceControlCenter
-            currentStep={19}
-            totalSteps={19}
-            draftMessage={draftMessage}
-            onBack={() => navigateToStep(19)}
-            onSaveProgress={() => saveDraft(20)}
-            onNext={() => navigateToStep(21)}
           />
         </div>
       </main>
@@ -925,7 +902,7 @@ export default function COORegistration() {
 
       <div className="coo-registration-workspace">
         <header className="coo-progress-header">
-          <div className="coo-step-label">STEP {currentStep - 1} OF 19</div>
+          <div className="coo-step-label">STEP {currentStep - 1} OF 18</div>
           <div
             className="coo-progress-track"
             role="progressbar"
@@ -1033,6 +1010,9 @@ export default function COORegistration() {
     </main>
   );
 }
+
+
+
 
 
 

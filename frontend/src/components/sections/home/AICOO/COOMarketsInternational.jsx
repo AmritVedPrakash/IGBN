@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   AlertTriangle,
   ArrowLeft,
@@ -340,7 +340,7 @@ export default function COOMarketsInternational({
     <>
       {/* Step Header */}
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -723,7 +723,7 @@ export default function COOMarketsInternational({
                   Your market information helps me identify where your AI Research, Buyer Discovery,
                   Sales and Business Development employees should focus.
                 </p>
-                <div className="coo-step5-speech-author">— AI COO</div>
+                <div className="coo-step5-speech-author">â€” AI COO</div>
               </div>
               <div className="coo-step5-avatar-box">
                 <img src={aiAgentImage} alt="AI Chief Operating Officer" />
@@ -985,4 +985,5 @@ export default function COOMarketsInternational({
     </>
   );
 }
+
 

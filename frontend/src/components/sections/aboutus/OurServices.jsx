@@ -90,7 +90,7 @@ export default function OurServices() {
             <span className="h-[5px] w-[5px] rotate-45 bg-[#D69A2B]" />
           </div>
 
-          <h2
+          {/* <h2
             className="
               whitespace-nowrap
               text-center
@@ -102,7 +102,7 @@ export default function OurServices() {
             "
           >
             Our Services
-          </h2>
+          </h2> */}
 
           {/* Right Line */}
           <div className="hidden w-full max-w-[450px] items-center sm:flex">

@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+﻿import { useState, useMemo } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -106,7 +106,7 @@ function SlackLogo() {
 function SalesforceLogo() {
   return (
     <div className="w-5 h-5 rounded bg-[#00A1E0] text-white font-bold flex items-center justify-center text-[11px] flex-shrink-0">
-      ☁
+      â˜
     </div>
   );
 }
@@ -114,7 +114,7 @@ function SalesforceLogo() {
 function HubSpotLogo() {
   return (
     <div className="w-5 h-5 rounded-full bg-[#FF7A59] text-white font-bold flex items-center justify-center text-[12px] flex-shrink-0">
-      ●
+      â—
     </div>
   );
 }
@@ -195,7 +195,7 @@ function GoogleDriveLogo() {
 function OneDriveLogo() {
   return (
     <div className="w-5 h-5 rounded bg-[#0078D4] text-white flex items-center justify-center text-[11px] flex-shrink-0">
-      ☁
+      â˜
     </div>
   );
 }
@@ -211,7 +211,7 @@ function SharePointLogo() {
 function DropboxLogo() {
   return (
     <div className="w-5 h-5 rounded bg-[#0061FF] text-white flex items-center justify-center text-[12px] flex-shrink-0">
-      ❖
+      â–
     </div>
   );
 }
@@ -237,7 +237,7 @@ function AsanaLogo() {
 function TrelloLogo() {
   return (
     <div className="w-5 h-5 rounded bg-[#0079BF] text-white font-bold flex items-center justify-center text-[12px] flex-shrink-0">
-      ❚❚
+      âšâš
     </div>
   );
 }
@@ -253,7 +253,7 @@ function CalendarLogo() {
 function OtherLogo() {
   return (
     <div className="w-5 h-5 rounded bg-slate-700 text-gray-300 font-bold flex items-center justify-center text-[14px] flex-shrink-0">
-      •••
+      â€¢â€¢â€¢
     </div>
   );
 }
@@ -406,7 +406,7 @@ export default function COOSystemsWorkspace({
     <>
       {/* Registration Progress Header */}
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -520,7 +520,7 @@ export default function COOSystemsWorkspace({
                   Your AI employees can work with the tools your company already uses. You decide which systems each employee can access.
                 </p>
                 <div className="mt-1.5 text-right font-bold text-[16px] text-[#854d0e]">
-                  — AI COO
+                  â€” AI COO
                 </div>
               </div>
               <div className="w-[78px] h-[78px] flex-shrink-0">
@@ -599,14 +599,14 @@ export default function COOSystemsWorkspace({
               </div>
             </section>
 
-            {/* Connect — Don't Share Passwords Card */}
+            {/* Connect â€” Don't Share Passwords Card */}
             <section className="bg-gradient-to-br from-[#0c2235]/95 to-[#04121e]/95 border border-[rgba(214,154,43,0.4)] rounded-xl p-4.5 shadow-lg">
               <div className="flex items-center gap-2 mb-2">
                 <div className="w-7 h-7 rounded-full bg-[rgba(214,154,43,0.15)] border border-[#d69a2b]/50 grid place-items-center text-[#f0c168]">
                   <ShieldCheck size={16} />
                 </div>
                 <h3 className="text-[18px] font-bold text-white m-0">
-                  Connect — Don't Share Passwords
+                  Connect â€” Don't Share Passwords
                 </h3>
               </div>
               <p className="text-[16px] text-[#cbd5e1] leading-relaxed mb-3.5 m-0">
@@ -802,4 +802,5 @@ export default function COOSystemsWorkspace({
     );
   }
 }
+
 

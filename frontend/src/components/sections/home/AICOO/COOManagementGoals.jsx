@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   AlertTriangle,
   ArrowLeft,
@@ -258,7 +258,7 @@ export default function COOManagementGoals({
     <>
       {/* Registration Progress Header */}
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -684,7 +684,7 @@ export default function COOManagementGoals({
                             className="p-1 hover:text-white disabled:opacity-30 cursor-pointer"
                             title="Move up"
                           >
-                            ▲
+                            â–²
                           </button>
                           <button
                             type="button"
@@ -693,7 +693,7 @@ export default function COOManagementGoals({
                             className="p-1 hover:text-white disabled:opacity-30 cursor-pointer"
                             title="Move down"
                           >
-                            ▼
+                            â–¼
                           </button>
                           <GripVertical size={16} className="text-[#94a3b8]" />
                         </div>
@@ -744,7 +744,7 @@ export default function COOManagementGoals({
                   I don't just need to know what your company does. I need to understand how you want me to work, what I can decide and what always comes back to you.
                 </p>
                 <div className="mt-1.5 text-right font-bold text-[16px] text-[#854d0e]">
-                  — AI COO
+                  â€” AI COO
                 </div>
               </div>
               <div className="w-[78px] h-[78px] flex-shrink-0">
@@ -937,4 +937,5 @@ export default function COOManagementGoals({
     </>
   );
 }
+
 

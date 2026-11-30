@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -46,13 +46,13 @@ const revenueModelOptions = [
 ];
 
 const companySizeOptions = [
-  "Below ₹50 Lakh",
-  "₹50 Lakh – ₹1 Crore",
-  "₹1 – 5 Crore",
-  "₹5 – 10 Crore",
-  "₹10 – 50 Crore",
-  "₹50 – 100 Crore",
-  "₹100 Crore+",
+  "Below â‚¹50 Lakh",
+  "â‚¹50 Lakh â€“ â‚¹1 Crore",
+  "â‚¹1 â€“ 5 Crore",
+  "â‚¹5 â€“ 10 Crore",
+  "â‚¹10 â€“ 50 Crore",
+  "â‚¹50 â€“ 100 Crore",
+  "â‚¹100 Crore+",
   "Prefer not to disclose",
 ];
 
@@ -61,10 +61,10 @@ const currencyOptions = ["INR", "USD", "EUR", "GBP", "AED"];
 const salesCycleOptions = [
   "Same day",
   "Less than 1 week",
-  "1 – 4 weeks",
-  "1 – 3 months",
-  "3 – 6 months",
-  "6 – 12 months",
+  "1 â€“ 4 weeks",
+  "1 â€“ 3 months",
+  "3 â€“ 6 months",
+  "6 â€“ 12 months",
   "Longer",
 ];
 
@@ -106,15 +106,15 @@ export default function COOBusinessModel({
     "Service Fees",
     "Distribution Margin",
   ];
-  const companySize = financialData.companySize || "₹1 – 5 Crore";
+  const companySize = financialData.companySize || "â‚¹1 â€“ 5 Crore";
   const minOrderValue = financialData.minOrderValue || "50,000";
   const maxOrderValue = financialData.maxOrderValue || "5,00,000";
   const currency = financialData.currency || "INR";
-  const salesCycle = financialData.salesCycle || "1 – 3 months";
+  const salesCycle = financialData.salesCycle || "1 â€“ 3 months";
   const paymentTerms = financialData.paymentTerms || ["Advance", "Net 30", "LC"];
   const commercialRules =
     financialData.commercialRules ||
-    `• We never sell below 20% gross margin.\n• Orders above ₹10 lakh require founder approval.\n• New international customers require verification.\n• Quotations must follow approved pricing templates.\n• We provide 5% additional discount for annual contracts.`;
+    `â€¢ We never sell below 20% gross margin.\nâ€¢ Orders above â‚¹10 lakh require founder approval.\nâ€¢ New international customers require verification.\nâ€¢ Quotations must follow approved pricing templates.\nâ€¢ We provide 5% additional discount for annual contracts.`;
   const vaultDocuments = financialData.vaultDocuments || [];
 
   const [uploadedFiles, setUploadedFiles] = useState([]);
@@ -154,8 +154,8 @@ export default function COOBusinessModel({
   };
 
   // Dynamic values for Quick Insights card
-  const currencySymbol = currency === "INR" ? "₹" : currency === "USD" ? "$" : currency === "EUR" ? "€" : "£";
-  const formattedOrderValue = `${currencySymbol}${minOrderValue} – ${currencySymbol}${maxOrderValue}`;
+  const currencySymbol = currency === "INR" ? "â‚¹" : currency === "USD" ? "$" : currency === "EUR" ? "â‚¬" : "Â£";
+  const formattedOrderValue = `${currencySymbol}${minOrderValue} â€“ ${currencySymbol}${maxOrderValue}`;
   const insightsRevenue = revenueModels.slice(0, 2).join(", ") + (revenueModels.length > 2 ? "..." : "");
   const insightsPayment = paymentTerms.slice(0, 3).join(", ");
 
@@ -163,7 +163,7 @@ export default function COOBusinessModel({
     <>
       {/* Step Header */}
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -521,7 +521,7 @@ export default function COOBusinessModel({
                   I need to understand how your business makes money. I don't need your complete financial records to understand your company.
                 </p>
                 <div className="mt-1.5 text-right font-bold text-[16px] text-[#854d0e]">
-                  — AI COO
+                  â€” AI COO
                 </div>
               </div>
               <div className="w-[78px] h-[78px] flex-shrink-0">
@@ -827,4 +827,5 @@ export default function COOBusinessModel({
     </>
   );
 }
+
 

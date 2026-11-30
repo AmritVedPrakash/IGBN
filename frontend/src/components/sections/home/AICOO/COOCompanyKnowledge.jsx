@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -191,7 +191,7 @@ export default function COOCompanyKnowledge({
     <>
       {/* Registration Progress Header */}
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -404,7 +404,7 @@ export default function COOCompanyKnowledge({
                           </span>
                         </div>
                         {idx < processSteps.length - 1 && (
-                          <span className="text-[#d69a2b] text-[18px] font-bold">→</span>
+                          <span className="text-[#d69a2b] text-[18px] font-bold">â†’</span>
                         )}
                       </div>
                     );
@@ -461,10 +461,10 @@ export default function COOCompanyKnowledge({
             <div className="flex items-center justify-between gap-3 p-1">
               <div className="flex-1 bg-[#f8fafc] text-[#0f172a] rounded-xl rounded-br-xs p-3.5 shadow-lg">
                 <p className="text-[16px] leading-snug m-0 text-[#0f172a]">
-                  I'm learning how work is done in your company—not collecting every document your company owns. This information helps me understand your processes, policies and way of working.
+                  I'm learning how work is done in your companyâ€”not collecting every document your company owns. This information helps me understand your processes, policies and way of working.
                 </p>
                 <div className="mt-1.5 text-right font-bold text-[16px] text-[#854d0e]">
-                  — AI COO
+                  â€” AI COO
                 </div>
               </div>
               <div className="w-[78px] h-[78px] flex-shrink-0">
@@ -664,4 +664,5 @@ function WorkflowIcon({ size = 22, className = "" }) {
     </svg>
   );
 }
+
 

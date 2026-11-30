@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -233,7 +233,7 @@ export default function COOPeopleOrganization({
     <>
       {/* Registration Progress Header */}
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -649,7 +649,7 @@ export default function COOPeopleOrganization({
                   Understanding who does what helps me identify where your AI workforce can support your team without replacing the decisions that should remain with your people.
                 </p>
                 <div className="mt-1.5 text-right font-bold text-[16px] text-[#854d0e]">
-                  — AI COO
+                  â€” AI COO
                 </div>
               </div>
               <div className="w-[78px] h-[78px] flex-shrink-0">
@@ -901,4 +901,5 @@ export default function COOPeopleOrganization({
     </>
   );
 }
+
 

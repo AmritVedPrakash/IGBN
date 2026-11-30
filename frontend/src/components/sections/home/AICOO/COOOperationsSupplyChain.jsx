@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -85,7 +85,7 @@ const approvalProcessOptions = [
   "Management + Finance Team",
   "Department Head Approval",
   "Founder Approval Only",
-  "Automated (< ₹50k), Management (> ₹50k)",
+  "Automated (< â‚¹50k), Management (> â‚¹50k)",
 ];
 
 const inventoryCategoriesOptions = [
@@ -107,9 +107,9 @@ const inventorySystemOptions = [
 
 const stockLevelOptions = [
   "Less than 15 days",
-  "15 – 30 days",
-  "1 – 2 months",
-  "2 – 3 months",
+  "15 â€“ 30 days",
+  "1 â€“ 2 months",
+  "2 â€“ 3 months",
   "3+ months",
 ];
 
@@ -308,7 +308,7 @@ export default function COOOperationsSupplyChain({
     "Jaipur",
   ];
   const inventorySystem = operationsData.inventorySystem || "Zoho Inventory";
-  const stockLevel = operationsData.stockLevel || "1 – 2 months";
+  const stockLevel = operationsData.stockLevel || "1 â€“ 2 months";
   const reorderProcess =
     operationsData.reorderProcess || "Automatic (Based on Stock Level)";
 
@@ -354,7 +354,7 @@ export default function COOOperationsSupplyChain({
     <>
       {/* Registration Progress Header */}
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -992,7 +992,7 @@ export default function COOOperationsSupplyChain({
                   I need to understand your operating model so I can coordinate Operations, Procurement, Inventory and Logistics AI employees effectively.
                 </p>
                 <div className="mt-1.5 text-right font-bold text-[16px] text-[#854d0e]">
-                  — AI COO
+                  â€” AI COO
                 </div>
               </div>
               <div className="w-[78px] h-[78px] flex-shrink-0">
@@ -1135,4 +1135,5 @@ export default function COOOperationsSupplyChain({
     </>
   );
 }
+
 

@@ -22,7 +22,14 @@ import {
   cities,
 } from "../../data/basicDetailsData";
 
-export default function BasicDetails({ next, back, updateData, data }) {
+export default function BasicDetails({
+  next,
+  back,
+  updateData,
+  data,
+  currentStep = 2,
+  totalSteps = 5,
+}) {
   const inputClass = `
 w-full
 h-11
@@ -85,7 +92,7 @@ font-semibold
 text-[#dfa62f]
 "
           >
-            Step 2 of 5 - Basic Details
+            Step {currentStep} of {totalSteps} - Basic Details
           </p>
         </motion.div>
 

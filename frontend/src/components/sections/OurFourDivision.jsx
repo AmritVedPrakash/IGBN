@@ -87,7 +87,7 @@ const divisions = [
     subtitle: "Intelligent Business Automation",
     description:
       "AI employees for finance, sales, operations, HR, customer support and business productivity.",
-    href: "/ai-coo",
+    href: "/ai-workforce",
   },
   {
     icon: BookOpen,

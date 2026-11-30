@@ -10,7 +10,6 @@ const registrationSteps = [
   "Operations & Supply Chain",
   "People & Organization",
   "Company Knowledge & Processes",
-  "Systems & Digital Workspace",
   "Management Style, Decision Rules & Goals",
   "Build Your AI Workforce",
   "Meet Your AI Employees",

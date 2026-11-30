@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -44,7 +44,7 @@ const starterProducts = [
     description: "Ready-to-eat millet-based cookies made with natural ingredients. High in fibre, no maida, no preservatives. Available in multiple flavours.",
     sellingUnit: "Per box",
     minimumOrderQuantity: "500 boxes",
-    typicalOrderQuantity: "1,000 – 5,000 boxes",
+    typicalOrderQuantity: "1,000 â€“ 5,000 boxes",
     leadTime: "15",
     productionCapacity: "50,000",
     ingredients: "Millet flour, jaggery, almonds",
@@ -149,7 +149,7 @@ function MarketPicker({ label, selected, onChange, optional = false }) {
               onClick={() => onChange(selected.filter((item) => item !== market))}
               type="button"
             >
-              {market} <span aria-hidden="true">×</span>
+              {market} <span aria-hidden="true">Ã—</span>
             </button>
           ))}
           {selected.length === 0 && <span className="coo-market-empty">Choose markets</span>}
@@ -255,7 +255,7 @@ export default function COOProductsServices({
   return (
     <>
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -345,7 +345,7 @@ export default function COOProductsServices({
                   <span className="coo-saved-product-copy">
                     <strong>{starter.name}</strong>
                     <span>{starter.category}</span>
-                    <span>{starter.productType}{starter.productType === "Service" ? " · Optional" : ""}</span>
+                    <span>{starter.productType}{starter.productType === "Service" ? " Â· Optional" : ""}</span>
                   </span>
                   <ChevronRight size={17} />
                 </button>
@@ -419,7 +419,7 @@ export default function COOProductsServices({
 
           <section className="coo-product-panel coo-commercial-panel">
             <div className="coo-products-panel-heading">
-              <span className="coo-product-icon"><span className="coo-currency-icon">₹</span></span>
+              <span className="coo-product-icon"><span className="coo-currency-icon">â‚¹</span></span>
               <div>
                 <h2>Commercial Information</h2>
                 <p>Tell me about the key commercial details.</p>
@@ -448,7 +448,7 @@ export default function COOProductsServices({
                 <input
                   id="coo-typical-order"
                   onChange={(event) => updateDraft("typicalOrderQuantity", event.target.value)}
-                  placeholder="1,000 – 5,000 boxes"
+                  placeholder="1,000 â€“ 5,000 boxes"
                   value={productDraft.typicalOrderQuantity}
                 />
               </Field>
@@ -580,7 +580,7 @@ export default function COOProductsServices({
             <div className="coo-products-assistant-message">
               The better I understand your products and services, the better I can coordinate Research,
               Sales, Business Development, Customer Service and Operations for your company.
-              <span>— AI COO</span>
+              <span>â€” AI COO</span>
             </div>
             <img alt="Your AI COO assistant" src={aiAgentImage} />
           </section>
@@ -618,7 +618,7 @@ export default function COOProductsServices({
             <span className="coo-product-icon"><LockKeyhole size={19} /></span>
             <div>
               <h2>You do not need to upload sensitive information.</h2>
-              <p>You don’t need to upload proprietary formulas, confidential engineering drawings or sensitive intellectual property.</p>
+              <p>You donâ€™t need to upload proprietary formulas, confidential engineering drawings or sensitive intellectual property.</p>
             </div>
           </section>
 
@@ -683,4 +683,5 @@ export default function COOProductsServices({
     </>
   );
 }
+
 

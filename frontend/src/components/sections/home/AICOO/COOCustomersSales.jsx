@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -73,9 +73,9 @@ const salesChannels = [
 
 const salesCycles = [
   "Less than 1 month",
-  "1 – 3 months",
-  "3 – 6 months",
-  "6 – 12 months",
+  "1 â€“ 3 months",
+  "3 â€“ 6 months",
+  "6 â€“ 12 months",
   "More than 12 months",
   "Varies by customer",
 ];
@@ -195,7 +195,7 @@ export default function COOCustomersSales({
   return (
     <>
       <header className="coo-progress-header">
-        <div className="coo-step-label">STEP {currentStep} OF 19</div>
+        <div className="coo-step-label">STEP {currentStep} OF 18</div>
         <div
           aria-label="Registration progress"
           aria-valuemax={12}
@@ -429,7 +429,7 @@ export default function COOCustomersSales({
               <input
                 id="coo-typical-order-value"
                 onChange={(event) => onChange("typicalOrderValue", event.target.value)}
-                placeholder="50,000 – 5,00,000"
+                placeholder="50,000 â€“ 5,00,000"
                 value={customerSales.typicalOrderValue}
               />
               <select
@@ -536,8 +536,8 @@ export default function COOCustomersSales({
         <aside className="coo-customers-aside" aria-label="Customer and sales guidance">
           <section className="coo-customers-assistant coo-product-panel">
             <div className="coo-customers-assistant-message">
-              I need to understand who you sell to and how you sell. I don’t need your entire customer database to understand your business.
-              <span>— AI COO</span>
+              I need to understand who you sell to and how you sell. I donâ€™t need your entire customer database to understand your business.
+              <span>â€” AI COO</span>
             </div>
             <img alt="Your AI COO assistant" src={aiAgentImage} />
           </section>
@@ -587,4 +587,5 @@ export default function COOCustomersSales({
     </>
   );
 }
+
 

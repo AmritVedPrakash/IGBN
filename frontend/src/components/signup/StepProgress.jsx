@@ -2,14 +2,20 @@ import React from "react";
 import { Check } from "lucide-react";
 import { motion } from "framer-motion";
 
-export default function StepProgress({ currentStep = 1 }) {
-  const steps = [
-    { id: 1, title: "Business Type" },
-    { id: 2, title: "Basic Details" },
-    { id: 3, title: "Select Industry & Buyer" },
-    { id: 4, title: "Business Details" },
-    { id: 5, title: "Verification" },
-  ];
+export default function StepProgress({ currentStep = 1, businessType = "" }) {
+  const steps = businessType === "buyer"
+    ? [
+        { id: 1, title: "Business Type" },
+        { id: 2, title: "Basic Details" },
+        { id: 3, title: "Verification" },
+      ]
+    : [
+        { id: 1, title: "Business Type" },
+        { id: 2, title: "Basic Details" },
+        { id: 3, title: "Select Industry & Buyer" },
+        { id: 4, title: "Business Details" },
+        { id: 5, title: "Verification" },
+      ];
 
   const ACTIVE = "#D69A2B";
   const CURRENT = "#D69A2B";

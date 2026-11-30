@@ -10,6 +10,7 @@ import BasicDetails from "./BesicDetails";
 import IndustryBuyer from "./IndustryBuyer";
 import ProductListing from "./ProductListing";
 import Plans from "./Plans";
+import Verification from "./Verification";
 import Success from "./Success";
 import "./CreateAccount.css";
 
@@ -78,10 +79,22 @@ export default function CreateAccount() {
             back={previousStep}
             updateData={updateFormData}
             data={formData}
+            currentStep={2}
+            totalSteps={formData.businessType === "buyer" ? 3 : 5}
           />
         );
 
       case 3:
+        if (formData.businessType === "buyer") {
+          return (
+            <Verification
+              next={nextStep}
+              back={previousStep}
+              updateData={updateFormData}
+              data={formData}
+            />
+          );
+        }
         return (
           <IndustryBuyer
             next={nextStep}
@@ -92,6 +105,9 @@ export default function CreateAccount() {
         );
 
       case 4:
+        if (formData.businessType === "buyer") {
+          return <Success data={formData} />;
+        }
         return (
           <ProductListing
             next={nextStep}
@@ -102,6 +118,9 @@ export default function CreateAccount() {
         );
 
       case 5:
+        if (formData.businessType === "buyer") {
+          return <Success data={formData} />;
+        }
         return (
           <Plans
             next={nextStep}
@@ -129,7 +148,12 @@ export default function CreateAccount() {
     >
       {/* Top Step Progress */}
 
-      <StepProgress currentStep={currentStep} />
+      {currentStep < (formData.businessType === "buyer" ? 4 : 6) && (
+        <StepProgress
+          currentStep={currentStep}
+          businessType={formData.businessType}
+        />
+      )}
 
       {/* Step Content */}
 

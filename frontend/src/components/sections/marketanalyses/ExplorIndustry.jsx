@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import {
   FlaskConical,
   CookingPot,
@@ -12,16 +13,19 @@ import {
 } from "lucide-react";
 
 export default function ExplorIndustry() {
+  const navigate = useNavigate();
   const [activeIndustry, setActiveIndustry] = useState("Chemicals");
 
   const industries = [
     {
       name: "Chemicals",
       icon: FlaskConical,
+      href: "/market-analyses/chemicals",
     },
     {
       name: "Food Processing",
       icon: CookingPot,
+      href: "/market-analyses/food-processing",
     },
     {
       name: "Coffee",
@@ -155,7 +159,12 @@ export default function ExplorIndustry() {
             return (
               <button
                 key={industry.name}
-                onClick={() => setActiveIndustry(industry.name)}
+                onClick={() => {
+                  setActiveIndustry(industry.name);
+                  if (industry.href) {
+                    navigate(industry.href);
+                  }
+                }}
                 className={`
                   group
                   flex

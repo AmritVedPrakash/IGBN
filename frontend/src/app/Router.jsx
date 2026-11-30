@@ -55,6 +55,11 @@ import ReaderOrderConfirmationPage from "../components/sections/home/GlobalPubli
 import ReaderLibraryPage from "../components/sections/home/GlobalPublishers/Readers/ReaderLibraryPage";
 import ReaderBookReaderPage from "../components/sections/home/GlobalPublishers/Readers/ReaderBookReaderPage";
 import COORegistration from "../components/sections/home/AICOO/COORegistration";
+import IGBNAIWorkforceLanding from "../components/sections/home/AICOO/IGBNAIWorkforceLanding";
+import ChemicalsMarketAnalysis from "../components/sections/marketanalyses/chemicals/ChemicalsMarketAnalysis";
+import BaseChemicalsMarketAnalysis from "../components/sections/marketanalyses/chemicals/BaseChemicalsMarketAnalysis";
+import FoodProcessingMarketAnalysis from "../components/sections/marketanalyses/foodprocessing/FoodProcessingMarketAnalysis";
+import ProcessedFruitsVegetablesMarketAnalysis from "../components/sections/marketanalyses/foodprocessing/ProcessedFruitsVegetablesMarketAnalysis";
 
 export default function Router() {
   const location = useLocation();
@@ -62,6 +67,15 @@ export default function Router() {
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
+        <Route
+          path="/ai-workforce"
+          element={
+            <PageTransition>
+              <IGBNAIWorkforceLanding />
+            </PageTransition>
+          }
+        />
+
         <Route
           path="/ai-coo"
           element={
@@ -274,6 +288,60 @@ export default function Router() {
           element={
             <PageTransition>
               <ServiceDetail />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/market-analyses/food-processing/processed-fruits-vegetables"
+          element={
+            <PageTransition>
+              <ProcessedFruitsVegetablesMarketAnalysis />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/market-analyses/food-processing/segment/:slug"
+          element={
+            <PageTransition>
+              <ProcessedFruitsVegetablesMarketAnalysis />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/market-analyses/food-processing"
+          element={
+            <PageTransition>
+              <FoodProcessingMarketAnalysis />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/market-analyses/chemicals/base-chemicals"
+          element={
+            <PageTransition>
+              <BaseChemicalsMarketAnalysis />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/market-analyses/chemicals/sector/:sectorSlug"
+          element={
+            <PageTransition>
+              <BaseChemicalsMarketAnalysis />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/market-analyses/chemicals"
+          element={
+            <PageTransition>
+              <ChemicalsMarketAnalysis />
             </PageTransition>
           }
         />
