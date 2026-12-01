@@ -54,25 +54,7 @@ import internationalImage from "../../../../assets/igbndivision/international.pn
 import founderOfficeImage from "../../../../assets/founder-office.png";
 
 import clientNehaImage from "../../../../assets/marketing-pr/client-neha-sharma.jpg";
-import clientRajivImage from "../../../../assets/marketing-pr/client-rajiv-mehta.jpg";
-import clientMichaelImage from "../../../../assets/marketing-pr/client-michael-tan.jpg";
-import authorPriyaImage from "../../../../assets/global-publishers/author-priya-nair.jpg";
-import authorNehaImage from "../../../../assets/global-publishers/author-neha-sharma.jpg";
-import authorAmitImage from "../../../../assets/global-publishers/author-amit-verma.jpg";
-import authorRajivImage from "../../../../assets/global-publishers/author-rajiv-mehta.jpg";
-import amanImage from "../../../../assets/team/aman-sethi.jpg";
-import aryanImage from "../../../../assets/team/aryan-bansal.jpg";
-import avinashImage from "../../../../assets/team/avinash-pal.jpg";
-import harmanImage from "../../../../assets/team/harman-sethi.jpg";
-import kanakImage from "../../../../assets/team/kanak-k-pandey.jpg";
-import karanImage from "../../../../assets/team/karan-singh.jpg";
-import muskanImage from "../../../../assets/team/muskan-kanaujia.jpg";
-import piyushImage from "../../../../assets/team/piyush-arora.jpg";
-import punyapravaImage from "../../../../assets/team/punyaprava-sahoo.jpg";
-import rakeshImage from "../../../../assets/team/rakesh-aggarwal.jpg";
-import sandeepImage from "../../../../assets/team/sandeep-kumar.jpg";
-import vikasImage from "../../../../assets/team/vikas-mehta.jpg";
-import jatinImage from "../../../../assets/testimonials/jatin-kumar.jpg";
+
 
 const heroStripFeatures = [
   { icon: MonitorCheck, label: "Your Workspace Your Control" },
@@ -128,261 +110,601 @@ const aiEmployees = [
     id: "email-agent",
     name: "AI Email Agent",
     description: "Manages your business emails, drafts & replies.",
-    image: clientRajivImage,
+    extendedDescription:
+      "Automatically reads incoming buyer & vendor inquiries, prepares context-aware replies using your product catalog, and schedules timely follow-ups so no opportunity is ever missed.",
+    image: aiAgentImage,
     icon: Mail,
     department: "Communication & Outreach",
     capabilities: [
       "Drafts professional replies to buyer & client inquiries",
       "Categorizes inbox messages by urgency & intent",
       "Schedules automated follow-ups with approval rules",
+      "Attaches approved product catalogs, brochures & specs",
+      "Summarizes long email threads for quick leadership review",
     ],
+    workflows: [
+      "Scans incoming RFQs & buyer emails in real time",
+      "Matches inquiry details against your Company Brain",
+      "Prepares personalized reply drafts for your approval",
+      "Logs conversation history & follow-up reminders in CRM",
+    ],
+    tools: ["Gmail", "Outlook", "HubSpot CRM", "Google Drive"],
+    kpis: [
+      { label: "Response Speed", value: "< 2 mins" },
+      { label: "Follow-up Consistency", value: "100%" },
+      { label: "Time Saved / Week", value: "14+ hrs" },
+    ],
+    approvalRule: "Drafts are queued for one-click approval before external sending.",
   },
   {
     id: "contract-agent",
     name: "AI Contract Agent",
     description: "Creates, reviews and manages contracts.",
-    image: clientNehaImage,
+    extendedDescription:
+      "Reviews commercial terms, NDAs, and export agreements against your company rules, highlighting risky clauses and tracking renewal deadlines across all active partnerships.",
+    image: aiAgentImage,
     icon: FileCheck2,
     department: "Legal & Compliance",
     capabilities: [
       "Reviews commercial terms and flags risky clauses",
       "Drafts vendor, NDA, and export agreements",
       "Tracks renewal dates and compliance milestones",
+      "Compares redlined versions and summarizes changes",
+      "Maintains a searchable repository of signed contracts",
     ],
+    workflows: [
+      "Ingests incoming draft contracts & PDFs",
+      "Cross-checks payment, liability & delivery clauses",
+      "Highlights deviations from standard company templates",
+      "Sends automated renewal & expiry alerts 30 days early",
+    ],
+    tools: ["Google Drive", "Microsoft 365", "DocuSign", "Company Vault"],
+    kpis: [
+      { label: "Review Turnaround", value: "85% faster" },
+      { label: "Clause Accuracy", value: "99.2%" },
+      { label: "Missed Renewals", value: "Zero" },
+    ],
+    approvalRule: "All final contract executions require founder/legal sign-off.",
   },
   {
     id: "customer-service",
     name: "AI Customer Service Manager",
     description: "Handles customer enquiries, tickets and support.",
-    image: authorPriyaImage,
+    extendedDescription:
+      "Delivers 24/7 responsive support across email and portal inquiries, resolves common order or product questions instantly, and escalates priority issues with complete context.",
+    image: aiAgentImage,
     icon: Headphones,
     department: "Customer Support",
     capabilities: [
       "Resolves tier-1 customer questions 24/7",
       "Logs, prioritizes, and routes support tickets",
       "Tracks SLA adherence and customer satisfaction",
+      "Provides instant order, shipping & spec updates",
+      "Generates weekly customer feedback & issue trends",
     ],
+    workflows: [
+      "Receives customer ticket & identifies account history",
+      "Drafts accurate resolution using approved knowledge base",
+      "Escalates urgent complaints immediately to human team",
+      "Follows up post-resolution to confirm satisfaction",
+    ],
+    tools: ["Gmail", "WhatsApp Business", "Zendesk / Freshdesk", "CRM"],
+    kpis: [
+      { label: "First Response Time", value: "Instant" },
+      { label: "Ticket Resolution", value: "94% Auto" },
+      { label: "CSAT Target", value: "4.9 / 5" },
+    ],
+    approvalRule: "Refunds, credits, and SLA exceptions always require approval.",
   },
   {
     id: "data-analyst",
     name: "AI Data Analyst",
     description: "Analyses your data and creates insights and reports.",
-    image: clientMichaelImage,
+    extendedDescription:
+      "Transforms raw sales, inventory, and market spreadsheets into clean executive insights, uncovering margin opportunities, demand patterns, and actionable growth trends.",
+    image: aiAgentImage,
     icon: BarChart3,
     department: "Business Intelligence",
     capabilities: [
       "Identifies sales trends and margin opportunities",
       "Cleans and consolidates multi-source spreadsheets",
       "Generates executive-ready charts and summaries",
+      "Detects anomalies in pricing, costs, or regional demand",
+      "Prepares custom data cuts for investor & board reviews",
     ],
+    workflows: [
+      "Connects to sales, finance & operational datasets",
+      "Normalizes & validates records for missing entries",
+      "Runs trend, cohort & variance analysis automatically",
+      "Delivers visual summary reports to your AI COO",
+    ],
+    tools: ["Excel / Sheets", "ERP Exports", "Power BI", "Company Brain"],
+    kpis: [
+      { label: "Report Generation", value: "10x faster" },
+      { label: "Data Accuracy", value: "99.8%" },
+      { label: "Insights / Week", value: "30+" },
+    ],
+    approvalRule: "Read-only analytics access with encrypted vault protection.",
   },
   {
     id: "knowledge-base",
     name: "AI Knowledge Base Agent",
     description: "Searches and understands your documents.",
-    image: kanakImage,
+    extendedDescription:
+      "Acts as your company's central memory—indexing SOPs, product catalogs, technical sheets, and policies so any team member or AI employee gets instant, verified answers.",
+    image: aiAgentImage,
     icon: BookOpen,
     department: "Knowledge Management",
     capabilities: [
       "Answers internal questions from SOPs & company docs",
       "Indexes product specs, catalogs, and policies",
       "Keeps institutional knowledge structured & searchable",
+      "Extracts key clauses & figures from large PDF manuals",
+      "Helps onboard new staff with guided policy Q&A",
     ],
+    workflows: [
+      "Indexes uploaded PDFs, docs, catalogs & manuals",
+      "Tags documents by department, product & security level",
+      "Provides cited answers in seconds with page references",
+      "Flags outdated documents needing periodic review",
+    ],
+    tools: ["Google Drive", "SharePoint", "Notion", "Company Vault"],
+    kpis: [
+      { label: "Search Speed", value: "< 1 sec" },
+      { label: "Docs Indexed", value: "Unlimited" },
+      { label: "Team Time Saved", value: "10+ hrs/wk" },
+    ],
+    approvalRule: "Strictly respects role-based folder & confidential permissions.",
   },
   {
     id: "executive-assistant",
     name: "AI Executive Assistant",
     description: "Helps with day-to-day administrative work.",
-    image: amanImage,
+    extendedDescription:
+      "Keeps leadership organized by preparing daily meeting briefs, summarizing lengthy email threads, tracking action items, and coordinating schedules across time zones.",
+    image: aiAgentImage,
     icon: Briefcase,
     department: "Leadership Support",
     capabilities: [
       "Prepares meeting briefs and daily action checklists",
       "Coordinates schedules and follow-up reminders",
       "Summarizes long email threads and reports",
+      "Drafts internal memos, agendas & meeting minutes",
+      "Prioritizes daily founder tasks with the AI COO",
     ],
+    workflows: [
+      "Reviews daily calendar & pending priority emails",
+      "Compiles morning executive briefing by 8:30 AM",
+      "Tracks delegated tasks across teams & sends nudges",
+      "Logs meeting notes & next steps automatically",
+    ],
+    tools: ["Google Calendar", "Outlook", "Gmail", "Slack / Teams"],
+    kpis: [
+      { label: "Admin Overhead", value: "-70%" },
+      { label: "Briefing Readiness", value: "Daily 8 AM" },
+      { label: "Action Follow-through", value: "98%" },
+    ],
+    approvalRule: "External calendar invites & travel bookings need confirmation.",
   },
   {
     id: "finance-manager",
     name: "AI Finance Manager",
     description: "Manages financial data and reporting.",
-    image: aryanImage,
+    extendedDescription:
+      "Compiles sales, purchase, and expense records into structured monthly reports, tracks receivables and payables, and alerts leadership on overdue invoices or budget variances.",
+    image: aiAgentImage,
     icon: FileSpreadsheet,
     department: "Finance & Accounting",
     capabilities: [
       "Compiles sales, purchase, and expense records",
       "Prepares monthly P&L and cashflow summaries",
       "Flags overdue invoices and budget variances",
+      "Reconciles vendor bills against purchase orders",
+      "Tracks GST / export documentation & tax readiness",
     ],
+    workflows: [
+      "Collects invoice, ledger & expense entries daily",
+      "Categorizes transactions by cost center & department",
+      "Generates weekly cashflow & receivables aging alerts",
+      "Prepares monthly financial pack for CA / CFO review",
+    ],
+    tools: ["Tally / Zoho Books", "Excel", "SAP / ERP", "Banking Reports"],
+    kpis: [
+      { label: "Closing Speed", value: "3x faster" },
+      { label: "Reconciliation", value: "99.5%" },
+      { label: "Overdue Tracking", value: "Real-time" },
+    ],
+    approvalRule: "Zero payment execution rights; reporting & alerts only.",
   },
   {
     id: "hr-recruitment",
     name: "AI HR & Recruitment Manager",
     description: "Recruitment, attendance, leave management and employee records.",
-    image: muskanImage,
+    extendedDescription:
+      "Streamlines hiring by screening resumes against role criteria, coordinates interview schedules, and maintains organized attendance, leave, and employee onboarding records.",
+    image: aiAgentImage,
     icon: UserCheck,
     department: "Human Resources",
     capabilities: [
       "Screens candidate resumes against role criteria",
       "Tracks attendance, leave requests, and rosters",
       "Maintains organized onboarding & employee files",
+      "Drafts job descriptions & interview scorecards",
+      "Sends policy reminders & training schedules to staff",
     ],
+    workflows: [
+      "Parses incoming CVs & ranks top-matching candidates",
+      "Schedules screening calls with hiring managers",
+      "Logs daily attendance & tracks leave balances",
+      "Prepares onboarding checklists for new hires",
+    ],
+    tools: ["HRMS", "Google Calendar", "Gmail", "Document Vault"],
+    kpis: [
+      { label: "Screening Speed", value: "90% faster" },
+      { label: "Record Accuracy", value: "100%" },
+      { label: "Onboarding Time", value: "-50%" },
+    ],
+    approvalRule: "Offer letters, salary terms & terminations require HR approval.",
   },
   {
     id: "inventory-manager",
     name: "AI Inventory Manager",
     description: "Tracks and manages your inventory.",
-    image: avinashImage,
+    extendedDescription:
+      "Monitors real-time stock levels across warehouses and SKUs, sends proactive low-stock and reorder alerts, and prepares inventory aging and movement reports.",
+    image: aiAgentImage,
     icon: Package,
     department: "Warehouse & Stock",
     capabilities: [
       "Monitors real-time stock levels across SKUs",
       "Sends automated low-stock & reorder alerts",
       "Generates inventory aging and movement reports",
+      "Identifies slow-moving or excess stock items",
+      "Coordinates stock availability with Sales & Production",
     ],
+    workflows: [
+      "Syncs daily inward & outward stock movements",
+      "Compares stock balances against safety thresholds",
+      "Triggers reorder recommendations to Purchase Manager",
+      "Compiles weekly warehouse valuation & aging sheets",
+    ],
+    tools: ["ERP / WMS", "Excel / Sheets", "Barcode Logs", "Slack"],
+    kpis: [
+      { label: "Stockouts Reduced", value: "80%" },
+      { label: "Inventory Visibility", value: "Real-time" },
+      { label: "Dead Stock Alerts", value: "Weekly" },
+    ],
+    approvalRule: "Stock write-offs and purchase orders require manager approval.",
   },
   {
     id: "it-support",
     name: "AI IT & Internal Support Manager",
     description: "Handles internal IT and support tasks.",
-    image: karanImage,
+    extendedDescription:
+      "Resolves everyday software, email, and access issues for your team, tracks IT assets and tool subscriptions, and monitors system integrations for uninterrupted operations.",
+    image: aiAgentImage,
     icon: Wrench,
     department: "IT & Systems",
     capabilities: [
       "Troubleshoots common software & access issues",
       "Tracks internal IT tickets and asset allocations",
       "Monitors tool integrations and uptime alerts",
+      "Manages software license renewals & seat counts",
+      "Guides employees on security & password best practices",
     ],
+    workflows: [
+      "Logs internal IT requests via chat or email",
+      "Provides step-by-step self-service fixes instantly",
+      "Tracks laptop/device inventory & warranty dates",
+      "Alerts admin on suspicious access or integration errors",
+    ],
+    tools: ["Microsoft 365", "Google Workspace", "Slack", "Ticketing System"],
+    kpis: [
+      { label: "Ticket Resolution", value: "< 15 mins" },
+      { label: "System Uptime", value: "99.9%" },
+      { label: "License Waste Saved", value: "25%" },
+    ],
+    approvalRule: "Admin privilege grants & hardware purchases require approval.",
   },
   {
     id: "logistics-manager",
     name: "AI Logistics Manager",
     description: "Tracks trucks, cargo and shipments.",
-    image: punyapravaImage,
+    extendedDescription:
+      "Monitors domestic dispatches and international export containers end-to-end, coordinates carrier updates, and alerts your team early on transit delays or customs holds.",
+    image: aiAgentImage,
     icon: Truck,
     department: "Logistics & Dispatch",
     capabilities: [
       "Monitors domestic & export shipment milestones",
       "Coordinates dispatch schedules and carrier updates",
       "Alerts teams on transit delays or customs holds",
+      "Verifies shipping docs (BL, Packing List, Invoice)",
+      "Compares freight quotes across logistics partners",
     ],
+    workflows: [
+      "Tracks active shipments from factory gate to port",
+      "Updates delivery ETAs in order records & CRM",
+      "Flags customs clearance or detention risks early",
+      "Shares automated dispatch updates with buyers",
+    ],
+    tools: ["Carrier Portals", "ERP", "Gmail", "WhatsApp Updates"],
+    kpis: [
+      { label: "On-Time Tracking", value: "100%" },
+      { label: "Delay Alerts", value: "Real-time" },
+      { label: "Doc Accuracy", value: "99.4%" },
+    ],
+    approvalRule: "Freight booking confirmations & claims require approval.",
   },
   {
     id: "mis-reporting",
     name: "AI MIS Reporting Manager",
     description: "Creates business reports and dashboards.",
-    image: piyushImage,
+    extendedDescription:
+      "Consolidates daily, weekly, and monthly KPIs across sales, finance, production, and operations into clean management dashboards for fast executive decisions.",
+    image: aiAgentImage,
     icon: LayoutDashboard,
     department: "Management Reporting",
     capabilities: [
       "Builds daily, weekly, and monthly MIS dashboards",
       "Consolidates departmental KPIs for leadership",
       "Highlights performance bottlenecks automatically",
+      "Tracks target vs. actual achievement by region/team",
+      "Exports clean PDF & Excel executive summary packs",
     ],
+    workflows: [
+      "Pulls verified metrics from connected departments",
+      "Validates KPI formulas & compares historical periods",
+      "Flags underperforming targets for AI COO review",
+      "Delivers scheduled MIS packs every Monday morning",
+    ],
+    tools: ["Excel / Sheets", "CRM", "ERP", "AI COO Dashboard"],
+    kpis: [
+      { label: "Reporting Time", value: "-90%" },
+      { label: "KPI Coverage", value: "All Depts" },
+      { label: "Delivery", value: "Automated" },
+    ],
+    approvalRule: "External investor/stakeholder reports require final sign-off.",
   },
   {
     id: "operations-manager",
     name: "AI Operations Manager",
     description: "Supports day-to-day operations and workflows.",
-    image: authorNehaImage,
+    extendedDescription:
+      "Coordinates daily cross-department workflows, ensures SOP compliance across recurring tasks, and escalates operational bottlenecks directly to your AI COO.",
+    image: aiAgentImage,
     icon: Workflow,
     department: "Operations",
     capabilities: [
       "Tracks daily operational tasks across teams",
       "Ensures SOP compliance on recurring workflows",
       "Escalates blockers to the AI COO and leadership",
+      "Monitors turnaround times across key processes",
+      "Prepares daily operational health scorecards",
     ],
+    workflows: [
+      "Checks morning task queues across departments",
+      "Follows up on overdue internal handoffs",
+      "Verifies checklist completion before stage sign-off",
+      "Reports daily operational summary to founder",
+    ],
+    tools: ["Asana / Trello", "ERP", "Slack / Teams", "Company SOPs"],
+    kpis: [
+      { label: "SOP Compliance", value: "98%" },
+      { label: "Bottleneck Detection", value: "Real-time" },
+      { label: "Cycle Efficiency", value: "+35%" },
+    ],
+    approvalRule: "Process overrides & resource reallocations need approval.",
   },
   {
     id: "order-manager",
     name: "AI Order Manager",
     description: "Manages order-related tasks and workflows.",
-    image: harmanImage,
+    extendedDescription:
+      "Processes incoming domestic and export orders, verifies commercial terms and stock availability, tracks fulfillment from confirmation to dispatch, and updates CRM records.",
+    image: aiAgentImage,
     icon: ShoppingCart,
     department: "Order Fulfillment",
     capabilities: [
       "Processes incoming orders and verifies details",
       "Tracks order status from confirmation to dispatch",
       "Updates customers and CRM records automatically",
+      "Coordinates order readiness with Warehouse & Logistics",
+      "Flags discrepancies in PO quantities or pricing",
     ],
+    workflows: [
+      "Validates incoming PO against approved price list",
+      "Checks SKU availability with Inventory Manager",
+      "Creates internal order tracking sheet & milestones",
+      "Sends order confirmation & dispatch updates",
+    ],
+    tools: ["ERP", "HubSpot CRM", "Gmail", "Google Sheets"],
+    kpis: [
+      { label: "Order Entry Speed", value: "5x faster" },
+      { label: "PO Accuracy", value: "99.7%" },
+      { label: "Customer Updates", value: "100% Auto" },
+    ],
+    approvalRule: "Discount exceptions & credit limit overrides need approval.",
   },
   {
     id: "process-manager",
     name: "AI Process Manager",
     description: "Helps manage and streamline processes.",
-    image: authorRajivImage,
+    extendedDescription:
+      "Maps repetitive business workflows, identifies delays and manual handoff gaps, maintains standardized SOP documentation, and tracks cycle-time improvements.",
+    image: aiAgentImage,
     icon: SlidersHorizontal,
     department: "Process Excellence",
     capabilities: [
       "Maps repetitive workflows and spots inefficiencies",
       "Maintains standardized process documentation",
       "Tracks cycle times across business functions",
+      "Recommends automation opportunities to AI COO",
+      "Audits process adherence across teams",
     ],
+    workflows: [
+      "Analyzes task logs & turnaround bottlenecks",
+      "Updates SOP playbooks when workflows evolve",
+      "Benchmarks department cycle times month-over-month",
+      "Generates quarterly efficiency improvement plans",
+    ],
+    tools: ["Notion", "Google Docs", "Workflow Logs", "AI COO"],
+    kpis: [
+      { label: "Process Standardization", value: "100%" },
+      { label: "Manual Handoffs", value: "-45%" },
+      { label: "SOP Up-to-date", value: "Always" },
+    ],
+    approvalRule: "Changes to core company SOPs require management approval.",
   },
   {
     id: "production-manager",
     name: "AI Production Manager",
     description: "Supports production planning and operations.",
-    image: rakeshImage,
+    extendedDescription:
+      "Assists with batch scheduling, capacity planning, and daily production output tracking while flagging raw material shortages early to prevent costly line downtime.",
+    image: aiAgentImage,
     icon: Cpu,
     department: "Manufacturing & Production",
     capabilities: [
       "Assists with batch scheduling and capacity planning",
       "Tracks daily production output against targets",
       "Flags raw material shortages before downtime",
+      "Monitors shift logs, scrap rates & quality checks",
+      "Coordinates production timelines with Order Manager",
     ],
+    workflows: [
+      "Reviews confirmed order backlog & delivery dates",
+      "Checks raw material stock with Inventory Manager",
+      "Prepares daily shift production target sheets",
+      "Logs output vs. plan and flags variance reasons",
+    ],
+    tools: ["ERP / MES", "Excel", "Inventory Logs", "Quality Sheets"],
+    kpis: [
+      { label: "Line Utilization", value: "+18%" },
+      { label: "Material Alerts", value: "Proactive" },
+      { label: "Output Visibility", value: "Shift-wise" },
+    ],
+    approvalRule: "Schedule changes & overtime approvals stay with Plant Head.",
   },
   {
     id: "project-manager",
     name: "AI Project Manager",
     description: "Helps plan, track and manage projects.",
-    image: sandeepImage,
+    extendedDescription:
+      "Breaks complex initiatives into structured milestones and tasks, follows up automatically on pending deliverables, and prepares clear weekly project status reports.",
+    image: aiAgentImage,
     icon: ClipboardCheck,
     department: "Project Delivery",
     capabilities: [
       "Breaks down milestones into assignable tasks",
       "Follows up on deadlines and pending deliverables",
       "Prepares weekly project status summaries",
+      "Identifies critical-path risks & resource delays",
+      "Coordinates cross-functional project check-ins",
     ],
+    workflows: [
+      "Creates project timeline & milestone dependencies",
+      "Sends polite deadline reminders to task owners",
+      "Updates completion % & flags at-risk milestones",
+      "Delivers Friday project health report to leadership",
+    ],
+    tools: ["Asana", "Trello", "Slack / Teams", "Google Calendar"],
+    kpis: [
+      { label: "On-Time Delivery", value: "+40%" },
+      { label: "Status Tracking", value: "Real-time" },
+      { label: "Meeting Time Saved", value: "6 hrs/wk" },
+    ],
+    approvalRule: "Scope changes & budget extensions require sponsor approval.",
   },
   {
     id: "purchase-manager",
     name: "AI Purchase Manager",
     description: "Supports procurement and purchasing.",
-    image: vikasImage,
+    extendedDescription:
+      "Compares supplier quotations side-by-side, tracks active purchase orders and vendor delivery timelines, and maintains your approved supplier and rate database.",
+    image: aiAgentImage,
     icon: ShoppingCart,
     department: "Procurement",
     capabilities: [
       "Compares supplier quotes and tracks purchase orders",
       "Monitors vendor delivery timelines and quality",
       "Maintains approved supplier & rate lists",
+      "Sends RFQs to multiple vendors for price discovery",
+      "Flags price increases or delayed vendor shipments",
     ],
+    workflows: [
+      "Receives reorder alert from Inventory Manager",
+      "Requests & compares quotes from approved suppliers",
+      "Prepares PO draft with best price & lead-time option",
+      "Tracks vendor dispatch until goods receipt (GRN)",
+    ],
+    tools: ["ERP", "Gmail", "Excel Comparison", "Vendor Portal"],
+    kpis: [
+      { label: "Cost Savings", value: "8–12%" },
+      { label: "Quote Turnaround", value: "3x faster" },
+      { label: "Vendor On-Time", value: "95%+" },
+    ],
+    approvalRule: "All PO releases & new vendor onboarding require approval.",
   },
   {
     id: "resolution-manager",
     name: "AI Resolution Manager",
     description: "Helps track and resolve business issues.",
-    image: authorAmitImage,
+    extendedDescription:
+      "Logs operational escalations and quality complaints, coordinates root-cause analysis and corrective actions across departments, and tracks every issue through to closure.",
+    image: aiAgentImage,
     icon: Shield,
     department: "Quality & Escalations",
     capabilities: [
       "Logs operational escalations and root causes",
       "Coordinates corrective actions across departments",
       "Tracks resolution timelines until closure",
+      "Prevents repeat issues via CAPA documentation",
+      "Prepares monthly quality & resolution scorecards",
     ],
+    workflows: [
+      "Captures customer or internal escalation details",
+      "Assigns investigation steps to relevant owners",
+      "Tracks SLA countdown & sends escalation nudges",
+      "Verifies corrective action before closing ticket",
+    ],
+    tools: ["Ticketing", "Gmail", "Quality Logs", "AI COO"],
+    kpis: [
+      { label: "Resolution Speed", value: "2x faster" },
+      { label: "Repeat Issues", value: "-60%" },
+      { label: "Audit Trail", value: "100%" },
+    ],
+    approvalRule: "Compensation, replacements & policy exceptions need sign-off.",
   },
   {
     id: "student-agent",
     name: "AI Student Agent",
     description: "Supports learning, study support and education-related tasks.",
-    image: jatinImage,
+    extendedDescription:
+      "Creates structured study guides, training modules, and clear research summaries while assisting learners with practice Q&A, concept breakdowns, and skill development.",
+    image: aiAgentImage,
     icon: GraduationCap,
     department: "Learning & Training",
     capabilities: [
       "Creates structured study guides and training modules",
       "Assists with research summaries and practice Q&A",
       "Supports skill development and onboarding learning",
+      "Breaks complex topics into easy step-by-step lessons",
+      "Tracks learning progress & quiz readiness",
     ],
+    workflows: [
+      "Reviews syllabus, notes, or training manuals",
+      "Generates concise summaries & flashcards",
+      "Creates interactive practice quizzes with explanations",
+      "Adapts study plan based on weak areas",
+    ],
+    tools: ["PDFs & Notes", "Knowledge Base", "Quiz Builder", "Docs"],
+    kpis: [
+      { label: "Study Efficiency", value: "3x faster" },
+      { label: "Concept Clarity", value: "Step-by-step" },
+      { label: "Availability", value: "24/7 Tutor" },
+    ],
+    approvalRule: "Operates within safe educational & company training scope.",
   },
 ];
 
@@ -756,45 +1078,60 @@ export default function IGBNAIWorkforceLanding() {
             No AI employee matched &ldquo;{searchQuery}&rdquo;. Try another keyword.
           </div>
         ) : (
-          <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
+          <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {filteredEmployees.map((emp) => {
               const Icon = emp.icon;
               return (
                 <article
                   key={emp.id}
-                  className="group flex flex-col justify-between rounded-xl border border-[#D69A2B]/35 bg-gradient-to-b from-[#071D34] to-[#041222] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.3)] transition hover:border-[#F0C168]"
+                  className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-[#D69A2B]/40 bg-gradient-to-b from-[#071D34] to-[#041222] shadow-[0_12px_30px_rgba(0,0,0,0.35)] transition-all duration-300 hover:-translate-y-1 hover:border-[#F0C168] hover:shadow-[0_16px_38px_rgba(214,154,43,0.18)]"
                 >
                   <div>
-                    <div className="flex items-start gap-3">
+                    {/* Top Half Image Area */}
+                    <div className="relative h-[220px] w-full overflow-hidden border-b border-[#D69A2B]/35 bg-[#031020]">
                       <img
                         src={emp.image}
                         alt={emp.name}
                         loading="lazy"
-                        className="h-16 w-14 shrink-0 rounded-lg border border-[#D69A2B]/50 object-cover object-top"
+                        className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                       />
-                      <div className="min-w-0 flex-1">
-                        <h3 className="text-[16px] font-bold leading-snug text-white">
-                          {emp.name}
-                        </h3>
-                        <span className="mt-1.5 inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#D69A2B]/15 text-[#F0C168]">
-                          <Icon size={16} />
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#041222] via-transparent to-transparent" />
+                      <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
+                        <span className="rounded-md border border-[#D69A2B]/50 bg-[#041428]/90 px-2.5 py-1 text-[16px] font-medium text-[#F0C168] backdrop-blur">
+                          {emp.department}
+                        </span>
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#D69A2B]/50 bg-[#041428]/90 text-[#F0C168] backdrop-blur">
+                          <Icon size={18} />
                         </span>
                       </div>
                     </div>
 
-                    <p className="mt-3 text-[16px] leading-snug text-[#CBD5E1]">
-                      {emp.description}
-                    </p>
+                    {/* Card Content */}
+                    <div className="p-5">
+                      <h3 className="font-serif text-[20px] font-bold leading-snug text-white group-hover:text-[#F0C168] transition-colors">
+                        {emp.name}
+                      </h3>
+
+                      <p className="mt-2.5 text-[16px] font-medium leading-snug text-[#F4F5F6]">
+                        {emp.description}
+                      </p>
+
+                      <p className="mt-2 line-clamp-3 text-[16px] leading-relaxed text-[#CBD5E1]">
+                        {emp.extendedDescription}
+                      </p>
+                    </div>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => setSelectedEmployee(emp)}
-                    className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-gradient-to-r from-[#F0C168] to-[#D69A2B] px-3 py-2 text-[16px] font-bold text-[#07111B] transition hover:brightness-105"
-                  >
-                    View Details
-                    <ArrowRight size={16} />
-                  </button>
+                  <div className="px-5 pb-5 pt-1">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedEmployee(emp)}
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#F0C168] to-[#D69A2B] px-4 py-3 text-[16px] font-bold text-[#07111B] shadow-[0_6px_18px_rgba(214,154,43,0.25)] transition hover:brightness-105"
+                    >
+                      View Details
+                      <ArrowRight size={17} />
+                    </button>
+                  </div>
                 </article>
               );
             })}
@@ -946,72 +1283,194 @@ export default function IGBNAIWorkforceLanding() {
         </div>
       </section>
 
-      {/* AI EMPLOYEE DETAIL MODAL */}
+      {/* AI EMPLOYEE DETAIL MODAL (LARGE NEAR-FULLSCREEN VIEW) */}
       {selectedEmployee && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-3 sm:p-6 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
           aria-labelledby="emp-modal-title"
         >
-          <div className="w-full max-w-[540px] rounded-2xl border border-[#D69A2B]/60 bg-[#06182C] p-6 shadow-2xl">
-            <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
+          <div className="flex max-h-[92vh] w-full max-w-[1280px] flex-col overflow-hidden rounded-2xl border border-[#D69A2B]/60 bg-[#051629] shadow-[0_24px_80px_rgba(0,0,0,0.75)]">
+            {/* Modal Top Header */}
+            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#D69A2B]/30 bg-gradient-to-r from-[#071E36] to-[#041324] px-6 py-5">
               <div className="flex items-center gap-4">
                 <img
                   src={selectedEmployee.image}
                   alt={selectedEmployee.name}
-                  className="h-16 w-16 rounded-xl border border-[#F0C168]/70 object-cover object-top"
+                  className="h-20 w-20 rounded-xl border-2 border-[#F0C168]/80 object-cover object-top shadow-lg"
                 />
                 <div>
-                  <span className="text-[16px] font-semibold text-[#F0C168]">
-                    {selectedEmployee.department}
-                  </span>
-                  <h3 id="emp-modal-title" className="font-serif text-[22px] font-bold text-white">
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="rounded-md border border-[#D69A2B]/50 bg-[#D69A2B]/15 px-3 py-1 text-[16px] font-semibold text-[#F0C168]">
+                      {selectedEmployee.department}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/40 bg-emerald-500/15 px-3 py-1 text-[16px] font-semibold text-emerald-300">
+                      <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                      Available 24/7 under AI COO
+                    </span>
+                  </div>
+                  <h3
+                    id="emp-modal-title"
+                    className="mt-1.5 font-serif text-[26px] font-bold text-white sm:text-[30px]"
+                  >
                     {selectedEmployee.name}
                   </h3>
                 </div>
               </div>
+
               <button
                 type="button"
                 onClick={() => setSelectedEmployee(null)}
                 aria-label="Close modal"
-                className="rounded-lg border border-white/15 p-2 text-[#CBD5E1] hover:bg-white/10 hover:text-white"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-[#08223D] px-4 py-2.5 text-[16px] font-semibold text-[#E2E8F0] transition hover:border-[#F0C168] hover:text-white"
               >
                 <X size={20} />
-              </button>
-            </div>
-
-            <p className="mt-4 text-[16px] leading-relaxed text-[#E2E8F0]">
-              {selectedEmployee.description}
-            </p>
-
-            <div className="mt-4 rounded-xl border border-white/10 bg-[#041120] p-4">
-              <p className="text-[16px] font-bold text-[#F0C168]">Key Responsibilities</p>
-              <ul className="mt-2.5 space-y-2">
-                {selectedEmployee.capabilities.map((cap) => (
-                  <li key={cap} className="flex items-start gap-2.5 text-[16px] text-[#E2E8F0]">
-                    <Check size={17} className="mt-1 shrink-0 text-emerald-400" />
-                    <span>{cap}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="mt-6 flex flex-wrap justify-end gap-3">
-              <button
-                type="button"
-                onClick={() => setSelectedEmployee(null)}
-                className="rounded-lg border border-white/20 px-4 py-2.5 text-[16px] font-semibold text-white hover:bg-white/10"
-              >
                 Close
               </button>
-              <Link
-                to="/ai-coo"
-                className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-[#F0C168] to-[#D69A2B] px-5 py-2.5 text-[16px] font-bold text-[#07111B]"
-              >
-                Explore & Hire in AI COO
-                <ArrowRight size={18} />
-              </Link>
+            </div>
+
+            {/* Modal Scrollable Body */}
+            <div className="flex-1 overflow-y-auto p-6 space-y-6">
+              {/* Role Overview + KPI Highlights */}
+              <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.35fr_1fr]">
+                <div className="rounded-2xl border border-[#D69A2B]/35 bg-[#071D34]/80 p-5">
+                  <p className="text-[16px] font-bold uppercase tracking-wider text-[#F0C168]">
+                    Role Overview
+                  </p>
+                  <p className="mt-2 text-[16px] font-semibold text-white">
+                    {selectedEmployee.description}
+                  </p>
+                  <p className="mt-2.5 text-[16px] leading-relaxed text-[#CBD5E1]">
+                    {selectedEmployee.extendedDescription}
+                  </p>
+                </div>
+
+                {/* Expected Business Impact / KPIs */}
+                <div className="rounded-2xl border border-[#D69A2B]/35 bg-[#041120] p-5">
+                  <p className="text-[16px] font-bold uppercase tracking-wider text-[#F0C168]">
+                    Expected Business Impact
+                  </p>
+                  <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
+                    {selectedEmployee.kpis.map((kpi) => (
+                      <div
+                        key={kpi.label}
+                        className="rounded-xl border border-white/10 bg-[#071D34] p-3.5 text-center"
+                      >
+                        <div className="font-serif text-[20px] font-bold text-[#F0C168]">
+                          {kpi.value}
+                        </div>
+                        <div className="mt-1 text-[16px] text-[#CBD5E1]">{kpi.label}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Responsibilities & How It Works Day-to-Day */}
+              <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                <div className="rounded-2xl border border-white/10 bg-[#041120] p-5">
+                  <div className="flex items-center gap-2 border-b border-white/10 pb-3">
+                    <CheckCircle2 size={20} className="text-[#F0C168]" />
+                    <h4 className="font-serif text-[20px] font-bold text-white">
+                      Key Responsibilities & Capabilities
+                    </h4>
+                  </div>
+                  <ul className="mt-4 space-y-3">
+                    {selectedEmployee.capabilities.map((cap) => (
+                      <li key={cap} className="flex items-start gap-3 text-[16px] text-[#E2E8F0]">
+                        <Check size={18} className="mt-1 shrink-0 text-emerald-400" />
+                        <span>{cap}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="rounded-2xl border border-white/10 bg-[#041120] p-5">
+                  <div className="flex items-center gap-2 border-b border-white/10 pb-3">
+                    <Workflow size={20} className="text-[#F0C168]" />
+                    <h4 className="font-serif text-[20px] font-bold text-white">
+                      Automated Daily Workflow
+                    </h4>
+                  </div>
+                  <ol className="mt-4 space-y-3">
+                    {selectedEmployee.workflows.map((step, idx) => (
+                      <li key={step} className="flex items-start gap-3 text-[16px] text-[#E2E8F0]">
+                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#D69A2B]/60 bg-[#D69A2B]/15 text-[16px] font-bold text-[#F0C168]">
+                          {idx + 1}
+                        </span>
+                        <span className="pt-0.5">{step}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </div>
+
+              {/* Connected Tools + Governance & Approval Control */}
+              {/* <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                <div className="rounded-2xl border border-white/10 bg-[#071D34]/60 p-5">
+                  <div className="flex items-center gap-2">
+                    <Settings2 size={20} className="text-[#F0C168]" />
+                    <h4 className="font-serif text-[20px] font-bold text-white">
+                      Connected Business Tools
+                    </h4>
+                  </div>
+                  <p className="mt-1.5 text-[16px] text-[#CBD5E1]">
+                    Works seamlessly with your existing systems using secure authorization:
+                  </p>
+                  <div className="mt-3.5 flex flex-wrap gap-2.5">
+                    {selectedEmployee.tools.map((tool) => (
+                      <span
+                        key={tool}
+                        className="rounded-lg border border-[#D69A2B]/40 bg-[#041428] px-3.5 py-2 text-[16px] font-semibold text-white"
+                      >
+                        {tool}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="rounded-2xl border border-[#D69A2B]/40 bg-[#071D34]/60 p-5">
+                  <div className="flex items-center gap-2">
+                    <ShieldCheck size={20} className="text-[#F0C168]" />
+                    <h4 className="font-serif text-[20px] font-bold text-white">
+                      Permissions & Approval Control
+                    </h4>
+                  </div>
+                  <p className="mt-2.5 text-[16px] leading-relaxed text-[#E2E8F0]">
+                    {selectedEmployee.approvalRule}
+                  </p>
+                  <p className="mt-2 text-[16px] text-[#CBD5E1]">
+                    Managed directly under your <strong className="text-[#F0C168]">AI COO</strong>{" "}
+                    with full audit logs and pause/edit control anytime.
+                  </p>
+                </div>
+              </div> */}
+            </div>
+
+            {/* Modal Footer Actions */}
+            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[#D69A2B]/30 bg-[#041324] px-6 py-4">
+              <p className="text-[16px] text-[#CBD5E1]">
+                Ready to add <strong className="text-white">{selectedEmployee.name}</strong> to your
+                digital workforce?
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => setSelectedEmployee(null)}
+                  className="rounded-xl border border-white/20 px-5 py-2.5 text-[16px] font-semibold text-white transition hover:bg-white/10"
+                >
+                  Close
+                </button>
+                <Link
+                  to="/ai-coo"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#F0C168] bg-gradient-to-r from-[#F0C168] to-[#D69A2B] px-6 py-2.5 text-[16px] font-bold text-[#07111B] shadow-[0_8px_24px_rgba(214,154,43,0.3)] transition hover:brightness-105"
+                >
+                  Explore & Hire in AI COO
+                  <ArrowRight size={18} />
+                </Link>
+              </div>
             </div>
           </div>
         </div>

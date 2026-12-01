@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {
   ArrowUpRight,
   BarChart3,
@@ -11,6 +12,14 @@ import { marketingServices } from "./marketingPRData";
 import { SectionTitle } from "./MarketingPRPlans";
 
 const icons = [PenTool, Sparkles, BarChart3, Camera, Megaphone, Search];
+const serviceRoutes = [
+  "/marketing-pr/services/branding",
+  "/marketing-pr/services/digital-marketing",
+  "/marketing-pr/services/performance-marketing",
+  "/marketing-pr/services/content-communication",
+  "/marketing-pr/services/public-relations",
+  "/marketing-pr/services/seo-analytics",
+];
 
 export default function MarketingPRServices() {
   return (
@@ -23,10 +32,12 @@ export default function MarketingPRServices() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {marketingServices.map(([title, image, ...items], index) => {
             const Icon = icons[index];
+            const href = serviceRoutes[index];
             return (
-              <article
+              <Link
                 key={title}
-                className="group overflow-hidden rounded-xl border border-[#725021]/70 bg-[#020D18] transition hover:-translate-y-1 hover:border-[#D69A2B]"
+                to={href}
+                className="group block overflow-hidden rounded-xl border border-[#725021]/70 bg-[#020D18] transition hover:-translate-y-1 hover:border-[#D69A2B]"
               >
                 <div className="relative h-36 overflow-hidden">
                   <img
@@ -42,7 +53,7 @@ export default function MarketingPRServices() {
                   <ArrowUpRight className="absolute right-3 top-3 text-[#F0C168] transition group-hover:translate-x-1 group-hover:-translate-y-1" />
                 </div>
                 <div className="p-4">
-                  <h3 className="text-base font-bold uppercase leading-tight text-white">
+                  <h3 className="text-base font-bold uppercase leading-tight text-white group-hover:text-[#F0C168]">
                     {title}
                   </h3>
                   <ul className="mt-3 space-y-1.5 text-xs leading-4 text-[#C7D1D9]">
@@ -56,7 +67,7 @@ export default function MarketingPRServices() {
                     ))}
                   </ul>
                 </div>
-              </article>
+              </Link>
             );
           })}
         </div>

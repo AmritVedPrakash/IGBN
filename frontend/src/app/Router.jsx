@@ -39,6 +39,12 @@ import StateIntelligence from "../components/sections/trade-intelligence/explore
 import RFQDetailPage from "../components/sections/home/InternationalRFQ/RFQDetailPage";
 import CompanyAnalysisDashboard from "../components/sections/home/AnalyzeCompany/CompanyAnalysisDashboard";
 import MarketingPR from "../pages/MarketingPR";
+import BrandingServicePage from "../components/sections/home/MarketingPR/services/BrandingServicePage";
+import DigitalMarketingServicePage from "../components/sections/home/MarketingPR/services/DigitalMarketingServicePage";
+import PerformanceMarketingServicePage from "../components/sections/home/MarketingPR/services/PerformanceMarketingServicePage";
+import ContentCommunicationServicePage from "../components/sections/home/MarketingPR/services/ContentCommunicationServicePage";
+import PublicRelationsServicePage from "../components/sections/home/MarketingPR/services/PublicRelationsServicePage";
+import SeoAnalyticsServicePage from "../components/sections/home/MarketingPR/services/SeoAnalyticsServicePage";
 import Studios from "../pages/Studios";
 import Publishers from "../pages/Publishers";
 import FactoryTours from "../pages/FactoryTours";
@@ -144,6 +150,60 @@ export default function Router() {
           element={
             <PageTransition>
               <MarketingPR />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/marketing-pr/services/branding"
+          element={
+            <PageTransition>
+              <BrandingServicePage />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/marketing-pr/services/digital-marketing"
+          element={
+            <PageTransition>
+              <DigitalMarketingServicePage />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/marketing-pr/services/performance-marketing"
+          element={
+            <PageTransition>
+              <PerformanceMarketingServicePage />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/marketing-pr/services/content-communication"
+          element={
+            <PageTransition>
+              <ContentCommunicationServicePage />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/marketing-pr/services/public-relations"
+          element={
+            <PageTransition>
+              <PublicRelationsServicePage />
+            </PageTransition>
+          }
+        />
+
+        <Route
+          path="/marketing-pr/services/seo-analytics"
+          element={
+            <PageTransition>
+              <SeoAnalyticsServicePage />
             </PageTransition>
           }
         />

@@ -40,7 +40,7 @@ const flagship = {
     { icon: Headphones, label: "Trade facilitation and end-to-end support" },
   ],
   cta: "Explore International Portal",
-  href: "/trade-intelligence",
+  href: "about",
 };
 
 const divisions = [

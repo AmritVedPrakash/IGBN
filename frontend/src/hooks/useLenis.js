@@ -8,14 +8,22 @@ export default function useLenis() {
       smooth: true,
     });
 
+    window.__igbnLenis = lenis;
+
+    let rafId;
     function raf(time) {
       lenis.raf(time);
-
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     }
 
-    requestAnimationFrame(raf);
+    rafId = requestAnimationFrame(raf);
 
-    return () => lenis.destroy();
+    return () => {
+      cancelAnimationFrame(rafId);
+      if (window.__igbnLenis === lenis) {
+        delete window.__igbnLenis;
+      }
+      lenis.destroy();
+    };
   }, []);
 }

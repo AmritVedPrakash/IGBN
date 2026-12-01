@@ -199,13 +199,7 @@ export default function COOAIWorkforceControlCenter({
                 </div>
               </div>
 
-              <button
-                type="button"
-                onClick={() => setActiveModal("office3d")}
-                className="px-4 py-2 rounded-xl bg-[#d69a2b] hover:bg-[#e0aa48] text-[#020d18] font-bold text-[16px] flex items-center gap-2 cursor-pointer transition-colors shrink-0 self-start sm:self-auto shadow-md"
-              >
-                <Building2 size={18} /> Enter 3D AI Office <ArrowRight size={16} />
-              </button>
+              
             </div>
 
             {/* Office Visual Floor Container */}
