@@ -55,6 +55,25 @@ import founderOfficeImage from "../../../../assets/founder-office.png";
 
 import clientNehaImage from "../../../../assets/marketing-pr/client-neha-sharma.jpg";
 
+// ai images 
+import ai1 from "../../../../assets/homebg/aiimg/ai1.png";
+import ai2 from "../../../../assets/homebg/aiimg/ai2.png";
+import ai3 from "../../../../assets/homebg/aiimg/ai3.png";
+import ai4 from "../../../../assets/homebg/aiimg/ai4.png";
+import ai5 from "../../../../assets/homebg/aiimg/ai5.png";
+import ai6 from "../../../../assets/homebg/aiimg/ai6.png";
+import ai7 from "../../../../assets/homebg/aiimg/ai7.jpeg";
+import ai8 from "../../../../assets/homebg/aiimg/ai8.jpeg";
+import ai9 from "../../../../assets/homebg/aiimg/ai9.jpeg";
+import ai10 from "../../../../assets/homebg/aiimg/ai10.jpeg";
+import ai11 from "../../../../assets/homebg/aiimg/ai11.jpeg";
+import ai12 from "../../../../assets/homebg/aiimg/ai12.jpeg";
+import ai13 from "../../../../assets/homebg/aiimg/ai13.jpeg";
+import ai14 from "../../../../assets/homebg/aiimg/ai14.jpeg";
+import ai15 from "../../../../assets/homebg/aiimg/ai15.jpeg";
+import ai16 from "../../../../assets/homebg/aiimg/ai16.jpeg";
+
+
 
 const heroStripFeatures = [
   { icon: MonitorCheck, label: "Your Workspace Your Control" },
@@ -112,7 +131,7 @@ const aiEmployees = [
     description: "Manages your business emails, drafts & replies.",
     extendedDescription:
       "Automatically reads incoming buyer & vendor inquiries, prepares context-aware replies using your product catalog, and schedules timely follow-ups so no opportunity is ever missed.",
-    image: aiAgentImage,
+    image: ai10,
     icon: Mail,
     department: "Communication & Outreach",
     capabilities: [
@@ -142,7 +161,7 @@ const aiEmployees = [
     description: "Creates, reviews and manages contracts.",
     extendedDescription:
       "Reviews commercial terms, NDAs, and export agreements against your company rules, highlighting risky clauses and tracking renewal deadlines across all active partnerships.",
-    image: aiAgentImage,
+    image: ai1,
     icon: FileCheck2,
     department: "Legal & Compliance",
     capabilities: [
@@ -172,7 +191,7 @@ const aiEmployees = [
     description: "Handles customer enquiries, tickets and support.",
     extendedDescription:
       "Delivers 24/7 responsive support across email and portal inquiries, resolves common order or product questions instantly, and escalates priority issues with complete context.",
-    image: aiAgentImage,
+    image: ai2,
     icon: Headphones,
     department: "Customer Support",
     capabilities: [
@@ -202,7 +221,7 @@ const aiEmployees = [
     description: "Analyses your data and creates insights and reports.",
     extendedDescription:
       "Transforms raw sales, inventory, and market spreadsheets into clean executive insights, uncovering margin opportunities, demand patterns, and actionable growth trends.",
-    image: aiAgentImage,
+    image: ai3,
     icon: BarChart3,
     department: "Business Intelligence",
     capabilities: [
@@ -232,7 +251,7 @@ const aiEmployees = [
     description: "Searches and understands your documents.",
     extendedDescription:
       "Acts as your company's central memory—indexing SOPs, product catalogs, technical sheets, and policies so any team member or AI employee gets instant, verified answers.",
-    image: aiAgentImage,
+    image: ai4,
     icon: BookOpen,
     department: "Knowledge Management",
     capabilities: [
@@ -262,7 +281,7 @@ const aiEmployees = [
     description: "Helps with day-to-day administrative work.",
     extendedDescription:
       "Keeps leadership organized by preparing daily meeting briefs, summarizing lengthy email threads, tracking action items, and coordinating schedules across time zones.",
-    image: aiAgentImage,
+    image: ai5,
     icon: Briefcase,
     department: "Leadership Support",
     capabilities: [
@@ -292,7 +311,7 @@ const aiEmployees = [
     description: "Manages financial data and reporting.",
     extendedDescription:
       "Compiles sales, purchase, and expense records into structured monthly reports, tracks receivables and payables, and alerts leadership on overdue invoices or budget variances.",
-    image: aiAgentImage,
+    image: ai6,
     icon: FileSpreadsheet,
     department: "Finance & Accounting",
     capabilities: [
@@ -322,7 +341,7 @@ const aiEmployees = [
     description: "Recruitment, attendance, leave management and employee records.",
     extendedDescription:
       "Streamlines hiring by screening resumes against role criteria, coordinates interview schedules, and maintains organized attendance, leave, and employee onboarding records.",
-    image: aiAgentImage,
+    image: ai7,
     icon: UserCheck,
     department: "Human Resources",
     capabilities: [
@@ -352,7 +371,7 @@ const aiEmployees = [
     description: "Tracks and manages your inventory.",
     extendedDescription:
       "Monitors real-time stock levels across warehouses and SKUs, sends proactive low-stock and reorder alerts, and prepares inventory aging and movement reports.",
-    image: aiAgentImage,
+    image: ai8,
     icon: Package,
     department: "Warehouse & Stock",
     capabilities: [
@@ -382,7 +401,7 @@ const aiEmployees = [
     description: "Handles internal IT and support tasks.",
     extendedDescription:
       "Resolves everyday software, email, and access issues for your team, tracks IT assets and tool subscriptions, and monitors system integrations for uninterrupted operations.",
-    image: aiAgentImage,
+    image: ai9,
     icon: Wrench,
     department: "IT & Systems",
     capabilities: [
@@ -412,7 +431,7 @@ const aiEmployees = [
     description: "Tracks trucks, cargo and shipments.",
     extendedDescription:
       "Monitors domestic dispatches and international export containers end-to-end, coordinates carrier updates, and alerts your team early on transit delays or customs holds.",
-    image: aiAgentImage,
+    image: ai10,
     icon: Truck,
     department: "Logistics & Dispatch",
     capabilities: [
@@ -442,7 +461,7 @@ const aiEmployees = [
     description: "Creates business reports and dashboards.",
     extendedDescription:
       "Consolidates daily, weekly, and monthly KPIs across sales, finance, production, and operations into clean management dashboards for fast executive decisions.",
-    image: aiAgentImage,
+    image: ai11,
     icon: LayoutDashboard,
     department: "Management Reporting",
     capabilities: [
@@ -472,7 +491,7 @@ const aiEmployees = [
     description: "Supports day-to-day operations and workflows.",
     extendedDescription:
       "Coordinates daily cross-department workflows, ensures SOP compliance across recurring tasks, and escalates operational bottlenecks directly to your AI COO.",
-    image: aiAgentImage,
+    image: ai12,
     icon: Workflow,
     department: "Operations",
     capabilities: [
@@ -502,7 +521,7 @@ const aiEmployees = [
     description: "Manages order-related tasks and workflows.",
     extendedDescription:
       "Processes incoming domestic and export orders, verifies commercial terms and stock availability, tracks fulfillment from confirmation to dispatch, and updates CRM records.",
-    image: aiAgentImage,
+    image: ai13,
     icon: ShoppingCart,
     department: "Order Fulfillment",
     capabilities: [
@@ -532,7 +551,7 @@ const aiEmployees = [
     description: "Helps manage and streamline processes.",
     extendedDescription:
       "Maps repetitive business workflows, identifies delays and manual handoff gaps, maintains standardized SOP documentation, and tracks cycle-time improvements.",
-    image: aiAgentImage,
+    image: ai14,
     icon: SlidersHorizontal,
     department: "Process Excellence",
     capabilities: [
@@ -562,7 +581,7 @@ const aiEmployees = [
     description: "Supports production planning and operations.",
     extendedDescription:
       "Assists with batch scheduling, capacity planning, and daily production output tracking while flagging raw material shortages early to prevent costly line downtime.",
-    image: aiAgentImage,
+    image: ai15,
     icon: Cpu,
     department: "Manufacturing & Production",
     capabilities: [
@@ -592,7 +611,7 @@ const aiEmployees = [
     description: "Helps plan, track and manage projects.",
     extendedDescription:
       "Breaks complex initiatives into structured milestones and tasks, follows up automatically on pending deliverables, and prepares clear weekly project status reports.",
-    image: aiAgentImage,
+    image: ai16,
     icon: ClipboardCheck,
     department: "Project Delivery",
     capabilities: [
@@ -622,7 +641,7 @@ const aiEmployees = [
     description: "Supports procurement and purchasing.",
     extendedDescription:
       "Compares supplier quotations side-by-side, tracks active purchase orders and vendor delivery timelines, and maintains your approved supplier and rate database.",
-    image: aiAgentImage,
+    image: ai4,
     icon: ShoppingCart,
     department: "Procurement",
     capabilities: [
@@ -652,7 +671,7 @@ const aiEmployees = [
     description: "Helps track and resolve business issues.",
     extendedDescription:
       "Logs operational escalations and quality complaints, coordinates root-cause analysis and corrective actions across departments, and tracks every issue through to closure.",
-    image: aiAgentImage,
+    image: ai5,
     icon: Shield,
     department: "Quality & Escalations",
     capabilities: [
@@ -682,7 +701,7 @@ const aiEmployees = [
     description: "Supports learning, study support and education-related tasks.",
     extendedDescription:
       "Creates structured study guides, training modules, and clear research summaries while assisting learners with practice Q&A, concept breakdowns, and skill development.",
-    image: aiAgentImage,
+    image: ai7,
     icon: GraduationCap,
     department: "Learning & Training",
     capabilities: [
