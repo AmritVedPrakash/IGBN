@@ -8,13 +8,14 @@ export default function StepProgress({ currentStep = 1, businessType = "" }) {
         { id: 1, title: "Business Type" },
         { id: 2, title: "Basic Details" },
         { id: 3, title: "Verification" },
+        { id: 4, title: "RFQ Plan" },
       ]
     : [
         { id: 1, title: "Business Type" },
         { id: 2, title: "Basic Details" },
         { id: 3, title: "Select Industry & Buyer" },
-        { id: 4, title: "Business Details" },
-        { id: 5, title: "Verification" },
+        { id: 4, title: "Add Products" },
+        { id: 5, title: "Choose Plan" },
       ];
 
   const ACTIVE = "#D69A2B";

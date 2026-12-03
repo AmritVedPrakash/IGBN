@@ -36,7 +36,7 @@ export default function Verification({ next, back, updateData, data }) {
             Verify Your Business
           </h1>
           <p className="mt-2 font-semibold text-[#dfa62f]">
-            Step 3 of 3 - Verification
+            Step 3 of {isBuyer ? 4 : 5} - Verification
           </p>
         </motion.div>
 

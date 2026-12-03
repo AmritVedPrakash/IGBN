@@ -72,7 +72,12 @@ import ai13 from "../../../../assets/homebg/aiimg/ai13.jpeg";
 import ai14 from "../../../../assets/homebg/aiimg/ai14.jpeg";
 import ai15 from "../../../../assets/homebg/aiimg/ai15.jpeg";
 import ai16 from "../../../../assets/homebg/aiimg/ai16.jpeg";
-
+import ai17 from "../../../../assets/homebg/aiimg/ai17.png";
+import ai18 from "../../../../assets/homebg/aiimg/ai18.png";
+import ai19 from "../../../../assets/homebg/aiimg/ai19.png";
+import ai20 from "../../../../assets/homebg/aiimg/ai20.png";
+import ai21 from "../../../../assets/homebg/aiimg/ai21.png";
+import ai22 from "../../../../assets/homebg/aiimg/ai22.png";
 
 
 const heroStripFeatures = [
@@ -131,7 +136,7 @@ const aiEmployees = [
     description: "Manages your business emails, drafts & replies.",
     extendedDescription:
       "Automatically reads incoming buyer & vendor inquiries, prepares context-aware replies using your product catalog, and schedules timely follow-ups so no opportunity is ever missed.",
-    image: ai10,
+    image: ai17,
     icon: Mail,
     department: "Communication & Outreach",
     capabilities: [
@@ -161,7 +166,7 @@ const aiEmployees = [
     description: "Creates, reviews and manages contracts.",
     extendedDescription:
       "Reviews commercial terms, NDAs, and export agreements against your company rules, highlighting risky clauses and tracking renewal deadlines across all active partnerships.",
-    image: ai1,
+    image: ai21,
     icon: FileCheck2,
     department: "Legal & Compliance",
     capabilities: [
@@ -281,7 +286,7 @@ const aiEmployees = [
     description: "Helps with day-to-day administrative work.",
     extendedDescription:
       "Keeps leadership organized by preparing daily meeting briefs, summarizing lengthy email threads, tracking action items, and coordinating schedules across time zones.",
-    image: ai5,
+    image: ai22,
     icon: Briefcase,
     department: "Leadership Support",
     capabilities: [
@@ -641,7 +646,7 @@ const aiEmployees = [
     description: "Supports procurement and purchasing.",
     extendedDescription:
       "Compares supplier quotations side-by-side, tracks active purchase orders and vendor delivery timelines, and maintains your approved supplier and rate database.",
-    image: ai4,
+    image: ai18,
     icon: ShoppingCart,
     department: "Procurement",
     capabilities: [
@@ -671,7 +676,7 @@ const aiEmployees = [
     description: "Helps track and resolve business issues.",
     extendedDescription:
       "Logs operational escalations and quality complaints, coordinates root-cause analysis and corrective actions across departments, and tracks every issue through to closure.",
-    image: ai5,
+    image: ai19,
     icon: Shield,
     department: "Quality & Escalations",
     capabilities: [
@@ -701,7 +706,7 @@ const aiEmployees = [
     description: "Supports learning, study support and education-related tasks.",
     extendedDescription:
       "Creates structured study guides, training modules, and clear research summaries while assisting learners with practice Q&A, concept breakdowns, and skill development.",
-    image: ai7,
+    image: ai20,
     icon: GraduationCap,
     department: "Learning & Training",
     capabilities: [
@@ -741,7 +746,7 @@ const businessExamples = [
   {
     title: "Example 2: Financial Reporting",
     agent: "AI Finance Manager",
-    image: founderOfficeImage,
+    image: ai13,
     points: [
       "Compiles sales, purchase and expense data",
       "Creates monthly financial reports",

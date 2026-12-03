@@ -80,7 +80,7 @@ export default function CreateAccount() {
             updateData={updateFormData}
             data={formData}
             currentStep={2}
-            totalSteps={formData.businessType === "buyer" ? 3 : 5}
+            totalSteps={formData.businessType === "buyer" ? 4 : 5}
           />
         );
 
@@ -106,7 +106,14 @@ export default function CreateAccount() {
 
       case 4:
         if (formData.businessType === "buyer") {
-          return <Success data={formData} />;
+          return (
+            <Plans
+              next={nextStep}
+              back={previousStep}
+              updateData={updateFormData}
+              data={formData}
+            />
+          );
         }
         return (
           <ProductListing
@@ -148,7 +155,7 @@ export default function CreateAccount() {
     >
       {/* Top Step Progress */}
 
-      {currentStep < (formData.businessType === "buyer" ? 4 : 6) && (
+      {currentStep < (formData.businessType === "buyer" ? 5 : 6) && (
         <StepProgress
           currentStep={currentStep}
           businessType={formData.businessType}

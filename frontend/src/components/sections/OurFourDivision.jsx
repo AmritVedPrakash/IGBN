@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import { href, Link } from "react-router-dom";
 import {
   ArrowRight,
   BarChart3,
@@ -78,7 +78,8 @@ const divisions = [
     subtitle: "Digital Product Development",
     description:
       "Professional websites, 3D websites, mobile applications, portals and custom digital solutions.",
-    href: "/digital-solutions",
+    // href: "/digital-solutions",
+      href: "/igbn-animated-development.html"
   },
   {
     icon: Bot,

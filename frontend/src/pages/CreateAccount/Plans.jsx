@@ -46,7 +46,14 @@ const THEME = {
 };
 
 export default function Plans({ next, back, updateData, data }) {
-  const [selected, setSelected] = useState(2);
+  const isBuyer = data?.businessType === "buyer";
+  const [selected, setSelected] = useState(() => {
+    const savedPlan = data?.plan?.name;
+    const savedIndex = ["FREE PLAN", "6 MONTHS PLAN", "12 MONTHS PLAN"].indexOf(
+      savedPlan,
+    );
+    return savedIndex >= 0 ? savedIndex : 2;
+  });
 
   const plans = [
     {
@@ -58,14 +65,23 @@ export default function Plans({ next, back, updateData, data }) {
       color: "green",
       cta: "Get Started Free",
 
-      features: [
-        "Share up to 4 RFQs",
-        "Access to Global Marketplace",
-        "View Buyer & Supplier Profiles",
-        "Basic Product Listing",
-        "Chat & Inquiries",
-        "Email Support",
-      ],
+      features: isBuyer
+        ? [
+            "Post up to 4 RFQs",
+            "Access to Global Marketplace",
+            "View Buyer & Supplier Profiles",
+            "Basic Buyer Profile",
+            "Chat & Supplier Inquiries",
+            "Email Support",
+          ]
+        : [
+            "Share up to 4 RFQs",
+            "Access to Global Marketplace",
+            "View Buyer & Supplier Profiles",
+            "Basic Product Listing",
+            "Chat & Inquiries",
+            "Email Support",
+          ],
     },
 
     {
@@ -77,14 +93,23 @@ export default function Plans({ next, back, updateData, data }) {
       color: "blue",
       cta: "Choose 6 Months Plan",
 
-      features: [
-        "All Free Plan Features",
-        "Share Unlimited RFQs",
-        "Priority Listing",
-        "Advanced Search & Filters",
-        "Buyer Insights",
-        "Priority Email Support",
-      ],
+      features: isBuyer
+        ? [
+            "All Free Plan Features",
+            "Post Unlimited RFQs",
+            "Priority RFQ Visibility",
+            "Advanced Search & Filters",
+            "Supplier Insights",
+            "Priority Email Support",
+          ]
+        : [
+            "All Free Plan Features",
+            "Share Unlimited RFQs",
+            "Priority Listing",
+            "Advanced Search & Filters",
+            "Buyer Insights",
+            "Priority Email Support",
+          ],
     },
 
     {
@@ -97,26 +122,54 @@ export default function Plans({ next, back, updateData, data }) {
       cta: "Choose 12 Months Plan",
       verified: true,
 
-      features: [
-        "All 6 Months Plan Features",
-        "Share Unlimited RFQs",
-        "Verified Supplier Badge",
-        "Top Ranking in Search Results",
-        "Featured Listing",
-        "Detailed Analytics & Reports",
-        "Dedicated Account Manager",
-        "Priority Support (24/7)",
-      ],
+      features: isBuyer
+        ? [
+            "All 6 Months Plan Features",
+            "Post Unlimited RFQs",
+            "Featured RFQ Visibility",
+            "Advanced Supplier Insights",
+            "Detailed Analytics & Reports",
+            "Dedicated Account Manager",
+            "Priority Support (24/7)",
+          ]
+        : [
+            "All 6 Months Plan Features",
+            "Share Unlimited RFQs",
+            "Verified Supplier Badge",
+            "Top Ranking in Search Results",
+            "Featured Listing",
+            "Detailed Analytics & Reports",
+            "Dedicated Account Manager",
+            "Priority Support (24/7)",
+          ],
     },
   ];
 
   const comparisonRows = [
     ["Credits", "20", "300", "1000"],
-    ["RFQ Cost", "5 Credits", "5 Credits", "5 Credits"],
-    ["RFQs You Can Share", "4", "Unlimited", "Unlimited"],
-    ["Verified Supplier Badge", false, false, true],
-    ["Priority Listing", false, true, true],
-    ["Featured Listing", false, false, true],
+    [
+      isBuyer ? "RFQ Cost to Post" : "RFQ Cost",
+      "5 Credits",
+      "5 Credits",
+      "5 Credits",
+    ],
+    [
+      isBuyer ? "RFQs You Can Post" : "RFQs You Can Share",
+      "4",
+      "Unlimited",
+      "Unlimited",
+    ],
+    ...(isBuyer
+      ? [
+          ["Priority RFQ Visibility", false, true, true],
+          ["Featured RFQ Visibility", false, false, true],
+          ["Supplier Insights", false, true, true],
+        ]
+      : [
+          ["Verified Supplier Badge", false, false, true],
+          ["Priority Listing", false, true, true],
+          ["Featured Listing", false, false, true],
+        ]),
     ["Dedicated Account Manager", false, false, true],
     ["Support", "Email", "Priority Email", "24/7 Priority"],
   ];
@@ -139,11 +192,11 @@ export default function Plans({ next, back, updateData, data }) {
           className="text-center mb-8"
         >
           <h1 className="text-3xl md:text-4xl font-bold text-[#172343]">
-            Create Your Account
+            {isBuyer ? "Choose Your RFQ Plan" : "Create Your Account"}
           </h1>
 
           <p className="text-[#dfa62f] font-semibold mt-2">
-            Step 5 of 5 - Choose Your Plan
+            Step {isBuyer ? 4 : 5} of {isBuyer ? 4 : 5} - Choose Your Plan
           </p>
         </motion.div>
 
@@ -225,7 +278,7 @@ export default function Plans({ next, back, updateData, data }) {
                           />
                           <span>
                             {f}
-                            {plan.verified &&
+                            {!isBuyer && plan.verified &&
                               f === "Verified Supplier Badge" && (
                                 <span className="ml-2 inline-flex items-center gap-1 bg-green-50 text-green-600 text-[10px] font-semibold px-2 py-0.5 rounded-full align-middle">
                                   <BadgeCheck size={11} />
@@ -381,19 +434,21 @@ export default function Plans({ next, back, updateData, data }) {
                 </div>
               </div>
 
-              <div className="mt-5 bg-[#fff8e8] p-3 rounded-lg flex gap-3">
-                <ShieldCheck size={18} className="text-[#dfa62f] shrink-0" />
+              {!isBuyer && (
+                <div className="mt-5 bg-[#fff8e8] p-3 rounded-lg flex gap-3">
+                  <ShieldCheck size={18} className="text-[#dfa62f] shrink-0" />
 
-                <div>
-                  <b className="text-sm text-[#172343]">
-                    Verified Supplier Badge
-                  </b>
+                  <div>
+                    <b className="text-sm text-[#172343]">
+                      Verified Supplier Badge
+                    </b>
 
-                  <p className="text-xs text-gray-500 mt-0.5">
-                    Stand out and build trust with global buyers.
-                  </p>
+                    <p className="text-xs text-gray-500 mt-0.5">
+                      Stand out and build trust with global buyers.
+                    </p>
+                  </div>
                 </div>
-              </div>
+              )}
             </div>
 
             <div className="bg-[#fff8eb] rounded-xl p-5">
@@ -402,15 +457,21 @@ export default function Plans({ next, back, updateData, data }) {
               <ul className="mt-4 space-y-3 text-sm text-[#344054]">
                 <li className="flex items-center gap-2">
                   <Check size={14} className="text-blue-500 shrink-0" />
-                  Get more RFQs & leads
+                  {isBuyer
+                    ? "Post more RFQs to reach suppliers"
+                    : "Get more RFQs & leads"}
                 </li>
                 <li className="flex items-center gap-2">
                   <Check size={14} className="text-blue-500 shrink-0" />
-                  Increase brand visibility
+                  {isBuyer
+                    ? "Improve visibility for your requirements"
+                    : "Increase brand visibility"}
                 </li>
                 <li className="flex items-center gap-2">
                   <Check size={14} className="text-blue-500 shrink-0" />
-                  Build trust with verified badge
+                  {isBuyer
+                    ? "Find and evaluate more suppliers"
+                    : "Build trust with verified badge"}
                 </li>
                 <li className="flex items-center gap-2">
                   <Check size={14} className="text-blue-500 shrink-0" />
